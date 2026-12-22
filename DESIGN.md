@@ -32,8 +32,8 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Length.** As long as it needs. Longer pieces scroll inside the page, and a "More" arrow shows until you reach the end.
 - **Type.** Hanken Grotesk only.
 - **W or L.** Every article gets one, small and light, in the margin of the contents. A W is a flex. An L is a lesson.
-- **The record.** Top right of the contents. Always the full record. It never changes as you point at articles.
-- **Issues.** Each magazine on the table is an issue with its own cover, contents and record. Fifteen articles fill one. The newest is on top, and the others are linked at the top right. Issue 1 is full. Covers use Rafe's own frames.
+- **The record.** Top right of the contents. One lifetime record across every issue, labeled "Lifetime", the same in every book. It never changes as you point at articles.
+- **Issues.** Each magazine on the table is an issue with its own cover and contents. Fifteen articles fill one. The newest is on top, and the others are linked at the top right. Issue 1 is full. Covers use Rafe's own frames.
 - **Being a top Google result is not permission.** Every borrowed picture still needs a license or a swap before launch.
 - **Plane stories** stay far apart in the running order.
 - **Ending.** Every article ends on its W or L with one plain reason, in first person (`verdict` in the file). Nothing comes after it. A W says how he won, an L says what he learned. The site will not build if one is missing. The fiction line sits on the left page.
@@ -74,7 +74,7 @@ Every character is from a skit of Rafe's that isn't out yet. They are waiting fo
 - Point at someone (tap on a phone) and a speech bubble says some version of "wait". It changes each time.
 - **Every line is word for word from Rafe's texts.** The one exception is the goldfish: he wants to get out, in lines Orly asked for.
 - **The TV** has three channels: "Coming soon", two palm trees swaying, then the couch guys. It does not talk and it is not clickable. The trees are Rafe's own frames from a stretch with no dialogue. Never show that video's title or words.
-- **Rejected: playing any of Rafe's movies.** Goldfish Problems was up briefly and Orly had it removed. His videos are for cutting characters out of, never for playing.
+- **Rejected: playing Goldfish Problems.** It was up briefly and Orly had it removed. Do not play any of Rafe's movies unless he asks for that one.
 - **The car picture** hangs under the TV. It is one of Rafe's drawings, frame and all. It says nothing. No room for it on phones.
 - **The goldfish** is from "Goldfish Problems". His chair plays Rafe's own 12 drawn frames at Rafe's speed (6 a second). Nothing about the swim is ours. Salt and Pepper share a chair to make room.
 - Remy works the office window. Behind him is Rafe's door with the light on. Rafe himself is never shown.
