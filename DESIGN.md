@@ -11,7 +11,8 @@ There is a table of reading material (while you wait). Reading is what the site 
 - Characters light up on hover but are not links. They are just who is there.
 - Salt and pepper small in their chairs. Remy in the window. The couch guys in a picture.
 - A stack of magazines on a table labeled "Reading material (while you wait)". It is the only link on the homepage.
-- Articles written by Orly on behalf of Rafe.
+- Articles written by Orly on behalf of Rafe. The voice of "Delay Everything" is approved.
+- The magazine opening on the table to a contents page.
 - The site is a surprise. It stays behind the password and out of search until Orly says otherwise.
 
 ## Rejected
@@ -22,11 +23,20 @@ There is a table of reading material (while you wait). Reading is what the site 
 - The 15 article ideas and headlines in `src/reading/`.
 - The "L" on One Sec. Rafe conceded that one in the thread. Idea: every article ends with a W or an L.
 
-## The magazine
-One magazine opens on the table to a contents page. Pointing at an article puts Rafe's own line on the facing page. Clicking turns the page to it.
+## The magazine: style guide
+It is a punk zine run off on a photocopier. Writing first, one picture each, very little else.
+- **Hover is the poster.** One picture and one line from Rafe. Never the article.
+- **Click is the article.** The page turns. Poster on the left, the whole piece on the right.
+- **Length.** One page, about 200 words. If a screen is too short, a "More" arrow shows.
+- **Picture.** One per article, only if it makes sense. Always black ink with visible dots on one flat paper color. Run it through `tools/xerox.py`. Rafe's own drawings come first.
+- **No picture yet?** Plain colored paper with his line at the top.
+- **Line.** On white pasted strips, lower case and punctuation exactly as he texted it.
+- **Type.** Hanken Grotesk only. Headline, body, nothing else. No ransom notes, no fake tape, no scribbles, no tilted boxes.
+- **Color.** One paper color per page, from Rafe's palette. Text pages are white.
+- **Ending.** A final score, W or L.
 
 ## Rafe's voice
-Taken from his texts with Orly. He argues like a sports commentator, not a professor: ranks things, borrows sports terms, makes a real case for something small, and takes the L when he loses. Short sentences. He is amused, never angry. That is the difference from Erick.
+Taken from his texts with Orly. He argues like a sports commentator, not a professor: ranks things, borrows sports terms, makes a real case for something small, and takes the L when he loses. Short sentences. A touch of Gen Z, never overt: his slang shows up in the poster line, not all over the article. He is amused, never angry. That is the difference from Erick.
 
 ## Adding an article
 Each file in `src/reading/` is one article. `line` is word for word from his texts and `source` says when. The text goes below the second `---`. With no text, the page says "Not written yet."

@@ -11,7 +11,7 @@ import { reading } from '../../data-reading.js';
       <div class="page right contents">
         <h1>Contents</h1>
         <ol>{reading.map((a) => (
-          <li><a href={`/reading/${a.slug}/`} data-line={a.line} data-color={a.color}><b>{a.order}</b><span>{a.title}</span><i>{a.result}</i></a></li>
+          <li><a href={`/reading/${a.slug}/`} data-line={a.line} data-color={a.color} data-image={a.image}><b>{a.order}</b><span>{a.title}</span><i>{a.result}</i></a></li>
         ))}</ol>
       </div>
       <div class="leaf open" data-cover aria-hidden="true">
@@ -58,16 +58,18 @@ import { reading } from '../../data-reading.js';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const wide = () => matchMedia('(min-aspect-ratio: 1/1)').matches;
 
-  // The facing page: his own line, on that article's color.
+  // The facing page is a poster: one picture, one line. The article is on the other side of the page.
   const facing = (a: HTMLElement) => {
+    const { line, color, image } = a.dataset;
     const d = document.createElement('div');
-    d.className = 'quote' + (a.dataset.line!.length > 44 ? ' long' : '');
-    d.style.background = a.dataset.color!;
-    const q = document.createElement('q'); q.textContent = a.dataset.line!;
-    const s = document.createElement('span'); s.textContent = 'Rafe Israel';
-    d.append(q, s);
+    d.className = `poster${image ? '' : ' bare'}${line!.length > 44 ? ' long' : ''}`;
+    d.style.background = color!;
+    if (image) { const i = new Image(); i.alt = ''; i.src = `/zine/${image}.webp`; d.append(i); }
+    const q = document.createElement('q'), s = document.createElement('span');
+    s.textContent = line!; q.append(s); d.append(q);
     return d;
   };
+  document.querySelectorAll<HTMLElement>('[data-image]').forEach((a) => { if (wide()) new Image().src = `/zine/${a.dataset.image}.webp`; });
   const show = (a: HTMLElement) => { cover.classList.add('gone'); left.replaceChildren(facing(a)); };
   document.querySelectorAll<HTMLAnchorElement>('[data-line]').forEach((a) => {
     a.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') show(a); });
