@@ -6,6 +6,8 @@ color: "#f2a33c"
 result: "W"
 verdict: "The guy who said turn it off did the whole banana section. We took the long way home."
 order: 15
+photo: wiggles.webp
+ratio: 1.833
 ---
 
 Fruit Salad by the Wiggles is an objective classic.

@@ -6,6 +6,8 @@ color: "#4ba774"
 result: "W"
 verdict: "I never told the story. I had some bread. It was really nice out."
 order: 3
+photo: gorilla.webp
+ratio: 0.750
 ---
 
 I've thought about this and I don't see a downside. If I have a gorilla that stays by my side, everyone within 10 feet calms down. That's inherent to the gorilla. I'm not even asking him to do anything.

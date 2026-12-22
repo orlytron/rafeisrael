@@ -6,6 +6,8 @@ color: "#6caae4"
 result: "L"
 verdict: "My brother broke it with mi casa es su casa. You can’t say it’s just France when Spanish is right there."
 order: 14
+photo: baguettes.webp
+ratio: 1.333
 ---
 
 I was trying to think of foreign phrases that everyone in America understands, like c'est la vie. All I had was feng shui, and I didn't love it.

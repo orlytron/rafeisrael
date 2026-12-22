@@ -37,7 +37,11 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Ending.** Every article ends on its W or L with one plain reason, in first person (`verdict` in the file). Nothing comes after it. A W says how he won, an L says what he learned. The site will not build if one is missing. The fiction line sits on the left page.
 
 ## Before launch
-`public/found/` holds other people's work (a game screenshot, two GIFs). Fine behind the password. Clear or swap each one before the site is public.
+`public/found/` holds other people's pictures. Fine behind the password. Clear or swap each before the site is public.
+- Most likely to be a problem: Wiggles still, GTA 6 shot, Someday GIF, fish hammer photo.
+- Check who took it: gorilla, salt in hands, foul pole, soda machine, Drake CDs, baguettes.
+- Lowest risk: the Franz Ferdinand car (1914).
+- Still empty: Regifting (fondue set).
 
 ## Rafe's voice
 Each article is a small tale, closer to Chaucer than to an opinion column. Rafe is the narrator. He is completely sure of himself, he sees everyone else clearly, and the story catches him out anyway.

@@ -6,6 +6,8 @@ color: "#6caae4"
 result: "W"
 verdict: "Clean the whole way through. Then I shut the laptop on my finger, and I had one ready."
 order: 9
+photo: drake-cds.webp
+ratio: 1.029
 ---
 
 There are people who'll tell you never to say bad words. Ask them if there's any time it's okay, and they'll go, "Well, if you drop something on your foot." So there's a schedule.

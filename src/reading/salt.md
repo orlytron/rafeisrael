@@ -4,10 +4,10 @@ line: "why use other shit just use salt"
 source: "Rafe to Orly, 2026-09-09. Line is word for word."
 color: "#e6dfb0"
 result: "L"
-photo: salt-cartoon.webp
-ratio: 0.8
 verdict: "I had the salt. I did not have the guy."
 order: 6
+photo: salt-hands.webp
+ratio: 1.501
 ---
 
 I went to an Argentine asado, and they only cook with salt.

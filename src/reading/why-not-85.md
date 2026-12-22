@@ -6,6 +6,8 @@ color: "#8ffb7c"
 result: "L"
 verdict: "I lost an argument to a man I made up, and I’m still down two dollars."
 order: 8
+photo: soda.webp
+ratio: 0.820
 ---
 
 If someone said, "I'm gonna give you $84,985," would your very first thought be wow, amazing? Or would it be why not 85?

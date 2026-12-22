@@ -6,6 +6,8 @@ color: "#e23d94"
 result: "W"
 verdict: "He tried to correct me and became the best example I’ve ever had."
 order: 7
+photo: franz-car.webp
+ratio: 1.663
 ---
 
 It's always dope to call something the Franz Ferdinand of something. That's one of my things.

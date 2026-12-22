@@ -6,6 +6,8 @@ color: "#e0be6a"
 result: "W"
 verdict: "Somebody tripped on it, and I ruled it a double."
 order: 11
+photo: foul-pole.webp
+ratio: 1.000
 ---
 
 An NBA court is 94 feet long. It's 94 feet in every building. A football field is a football field. Then there's baseball, where the outfield is whatever the guy who built it was feeling that day.
