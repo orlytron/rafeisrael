@@ -3,9 +3,7 @@ import Page from '../../layouts/Page.astro';
 import '../../reading.css';
 import { reading } from '../../data-reading.js';
 import Poster from '../../components/Poster.astro';
-// Running record: the score as of each article.
-let w = 0, l = 0;
-const list = reading.map((a) => { a.result === 'W' ? w++ : l++; return { ...a, record: `${w}–${l}` }; });
+const w = reading.filter((a) => a.result === 'W').length, l = reading.length - w;
 ---
 <Page title="Reading material | Rafe Israel" description="Reading material by Rafe Israel." bg="#8a5a34">
   <main class="table-top">
@@ -13,12 +11,12 @@ const list = reading.map((a) => { a.result === 'W' ? w++ : l++; return { ...a, r
     <div class="spread" data-spread>
       <div class="page left"><div class="hold" data-left></div></div>
       <div class="page right contents">
-        <header><h1>Contents</h1><p data-record aria-label={`Record: ${w} wins, ${l} losses`}>{w}–{l}</p></header>
-        <ol>{list.map((a) => (
-          <li><a href={`/reading/${a.slug}/`} data-item={a.slug} data-as-of={a.record}><b>{a.order}</b><span>{a.title}</span><i>{a.result}</i></a></li>
+        <header><h1>Contents</h1><p aria-label={`Record: ${w} wins, ${l} losses`}>{w}–{l}</p></header>
+        <ol>{reading.map((a) => (
+          <li><a href={`/reading/${a.slug}/`} data-item={a.slug}><b>{a.order}</b><span>{a.title}</span><i>{a.result}</i></a></li>
         ))}</ol>
       </div>
-      {list.map((a) => <template data-poster={a.slug}><Poster a={a} /></template>)}
+      {reading.map((a) => <template data-poster={a.slug}><Poster a={a} /></template>)}
       <div class="leaf open" data-cover aria-hidden="true">
         <div class="face cover"><strong>Reading material</strong><small>(while you wait)</small><img src="/art/read-chair.webp" alt="" width="824" height="702" /></div>
         <div class="face back inside"><img src="/art/read-chair.webp" alt="" width="824" height="702" /></div>
@@ -71,10 +69,7 @@ const list = reading.map((a) => { a.result === 'W' ? w++ : l++; return { ...a, r
     play(d);
     return d;
   };
-  // At rest, the full record. On an article, the score as of that one.
-  const record = $('[data-record]'), total = record.textContent!;
-  $('ol').addEventListener('pointerleave', () => { record.textContent = total; });
-  const show = (a: HTMLElement) => { cover.classList.add('gone'); left.replaceChildren(facing(a)); record.textContent = a.dataset.asOf!; };
+  const show = (a: HTMLElement) => { cover.classList.add('gone'); left.replaceChildren(facing(a)); };
   document.querySelectorAll<HTMLAnchorElement>('[data-item]').forEach((a) => {
     a.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') show(a); });
     a.addEventListener('focus', () => show(a));

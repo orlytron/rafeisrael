@@ -31,7 +31,7 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Length.** One page, about 200 words. If a screen is too short, a "More" arrow shows.
 - **Type.** Hanken Grotesk only.
 - **W or L.** Every article gets one, small and light, in the margin of the contents. A W is a flex. An L is a lesson.
-- **The record.** Top right of the contents. The full record at rest, and the score as of an article when you point at it.
+- **The record.** Top right of the contents. Always the full record. It never changes as you point at articles.
 - **Past 15 articles,** the contents turns to a second page and the record carries over. It does not scroll.
 - **Ending.** In first person. A W ends on the flex. An L ends on what he learned. No verdicts.
 
