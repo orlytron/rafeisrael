@@ -8,7 +8,7 @@ photo: coach.webp
 ratio: 1.002
 verdict: "Phil took about eleven years off my plan. Now I have to go tell the Lakers."
 issue: 2
-order: 5
+order: 9
 ---
 
 A guy started a basketball podcast, and then he was the coach of the Lakers. That happened. So there’s a road now, and I’d be crazy not to take it.

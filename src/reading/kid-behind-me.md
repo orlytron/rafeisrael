@@ -8,7 +8,7 @@ photo: kid.webp
 ratio: 0.883
 verdict: "He got my eye right. At the bottom his mom had helped him write, “So far he seems chill.”"
 issue: 2
-order: 7
+order: 10
 ---
 
 There’s a kid in the row behind me. So far he seems chill. Something to keep an eye on.

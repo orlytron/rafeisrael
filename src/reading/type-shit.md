@@ -2,13 +2,13 @@
 title: "Type Shit"
 line: "type shit might have to be my mantra"
 source: "Rafe to Orly, 2025-11-03. Line is word for word."
-color: "#4ba774"
+color: "#b9fdcd"
 result: "L"
 photo: type-hat.webp
 ratio: 1.000
 verdict: "Two words. In fairness, I nailed both of them."
 issue: 2
-order: 6
+order: 7
 ---
 
 If you think about it, type shit is a double entendre. It’s what I want to achieve, and it’s what I have to do to achieve it. That’s the whole job of a writer in two words, and I got it from a guy outside a smoothie place who was talking about parking.
