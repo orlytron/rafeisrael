@@ -3,24 +3,31 @@
 Status: homepage direction chosen by Orly on 2026-12-21. Names and copy marked "placeholder" are not approved.
 
 ## Idea
-Rafe's own characters sit in chairs in a waiting room. The sign says he will be with you shortly.
-Each character opens the page for its sketch. The site never winks.
+Rafe's own characters sit in a waiting room. The sign says he will be with you shortly.
+There is a table of reading material (while you wait). Reading is what the site is for. The site never winks.
 
 ## Approved
-- The waiting room as the homepage, in the plain style with orange chairs. Orly asked for his characters in the chairs, the small non-human ones first (2026-12-21).
-- Hover lights things up, using the mechanic from ErickEly.com.
-- A made-up blog.
+- The waiting room as the homepage, plain style, orange chairs.
+- Characters light up on hover but are not links. They are just who is there.
+- Salt and pepper small in their chairs. Remy in the window. The couch guys in a picture.
+- A stack of magazines on a table labeled "Reading material (while you wait)". It is the only link on the homepage.
+- Articles written by Orly on behalf of Rafe.
 - The site is a surprise. It stays behind the password and out of search until Orly says otherwise.
 
+## Rejected
+- Articles in the characters' voices, and a sign that answers each character.
+- A page for each character.
+
 ## Placeholder, not approved
-- Sketch names and order (`src/data/waiting.js`), "Still waiting." and "Next, please".
-- The lines the sign changes to (`data-call` in `src/pages/index.astro`).
-- The blog as a magazine called Waiting, written by the characters. "Pass the Salt" is a voice sample.
+- The three cover headlines in `src/reading/`.
+
+## Adding an article
+Each file in `src/reading/` is one magazine: a headline, a picture and a color at the top, the text below. With no text, the page says "Not written yet."
+Every article carries the line "This article is fiction."
 
 ## Hover
 - At rest every character is drawn in one ink on white. The chairs are the color.
-- Pointing at one opens its real color from where the cursor came in, dims the room, and rewrites the sign letter by letter.
-- Pairs from the same sketch light together.
+- Pointing at one opens its real color from where the cursor came in and dims the room. Pairs light together.
 - Touch screens have no hover, so everyone is in color.
 
 ## Art

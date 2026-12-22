@@ -1,0 +1,37 @@
+---
+import Page from '../../layouts/Page.astro';
+const items = Object.entries(import.meta.glob('../../reading/*.md', { eager: true }))
+  .map(([p, m]) => ({ slug: p.split('/').pop().replace('.md', ''), ...m.frontmatter }))
+  .sort((a, b) => a.order - b.order);
+---
+<Page title="Reading material | Rafe Israel" description="Reading material by Rafe Israel." bg="#8a5a34">
+  <main>
+    <header><a href="/">Rafe Israel</a><h1>Reading material <span>(while you wait)</span></h1></header>
+    <ul>
+      {items.map((m) => (
+        <li><a class:list={['mag', m.picture]} href={`/reading/${m.slug}/`} style={`background:${m.bg}`}>
+          <img src={`/art/read-${m.art}.webp`} alt="" width={m.w} height={m.h} />
+          <strong>{m.title}</strong>
+        </a></li>
+      ))}
+    </ul>
+  </main>
+</Page>
+<style>
+  main { min-height: 100svh; display: flex; flex-direction: column; color: #fff; padding: clamp(18px, 2.6vw, 40px) clamp(20px, 5vw, 72px); }
+  header { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; flex-wrap: wrap; }
+  header a { font-size: clamp(18px, 1.7vw, 24px); font-weight: 600; padding: 10px 0; text-underline-offset: .2em; }
+  h1 { margin: 0; font-size: clamp(18px, 1.7vw, 24px); font-weight: 600; } h1 span { font-weight: 500; }
+  ul { --w: min(26vw, 50svh); flex: 1; list-style: none; margin: 0; padding: 24px 0; display: flex; justify-content: center; align-items: center; gap: calc(var(--w) * .1); }
+  .mag { display: flex; flex-direction: column; width: var(--w); aspect-ratio: 3 / 4; overflow: hidden; color: #0d0d0d; text-decoration: none; box-shadow: 0 2px 0 #cfc8b8, 0 5px 0 #f7faf6, 0 7px 0 #cfc8b8, 0 12px 0 #67411f; transition: rotate .5s cubic-bezier(.22, 1, .36, 1), translate .5s cubic-bezier(.22, 1, .36, 1); }
+  li:nth-child(1) .mag { rotate: -4deg; } li:nth-child(2) .mag { rotate: 2.5deg; translate: 0 -3%; } li:nth-child(3) .mag { rotate: -1.5deg; translate: 0 3%; }
+  .mag:focus-visible { rotate: 0deg; translate: 0 -2%; }
+  @media (hover: hover) { .mag:hover { rotate: 0deg; translate: 0 -2%; } }
+  .mag img { width: 100%; height: auto; flex: none; }
+  .bottom img { order: 2; margin-top: auto; }
+  strong { padding: 6% 7%; font-size: calc(var(--w) * .125); line-height: 1; font-weight: 600; letter-spacing: -.03em; text-wrap: balance; }
+  .top strong { margin-top: auto; }
+  .bottom strong { font-size: calc(var(--w) * .21); }
+  @media (max-aspect-ratio: 1/1) { ul { --w: min(78vw, 420px); flex-direction: column; gap: 44px; padding: 36px 0 56px; } }
+  @media (prefers-reduced-motion: reduce) { .mag { transition: none; } }
+</style>
