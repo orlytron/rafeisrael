@@ -38,7 +38,7 @@ const say = (k) => JSON.stringify(says[k]);
       <path d="M82 82L58 54M82 82l42-20" stroke="#17302c" stroke-width="7" stroke-linecap="round"/>
       <path class="second" d="M82 82l-8 52" stroke="#d2491c" stroke-width="3"/>
     </svg>
-    <button class="who tv under" data-say={say('couch')} aria-label="A television. Coming soon."><span class="screen"><Art art="tv" w={818} h={420} /><img class="trees" src="/art/trees.webp" alt="" width="560" height="288" /><b>Coming soon</b></span></button>
+    <button class="who tv under" data-say={say('couch')} data-play aria-label="A television. Play Goldfish Problems, a movie by Rafe Israel."><span class="screen"><Art art="tv" w={818} h={420} /><img class="trees" src="/art/trees.webp" alt="" width="560" height="288" /><span class="title"><img src="/art/goldfish-title.webp" alt="" width="720" height="370" /><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="20" fill="#17302c"/><path d="M15 11l15 9-15 9z" fill="#fff"/></svg></span><b>Coming soon</b></span></button>
     <button class="who window under" data-say={say('remy')} aria-label="Remy, in the office window">
       <svg viewBox="0 0 300 268" aria-hidden="true">
         <path d="M0 0h300v268H0z" fill="#e8dcb8"/>
@@ -55,7 +55,7 @@ const say = (k) => JSON.stringify(says[k]);
 
     <div class="row">
       <button class="who seat salt" data-say={say('salt')} aria-label="Salt and Pepper"><Chair /><Art art="salt" w={207} h={438} /><Art art="pepper" w={205} h={431} /></button>
-      <button class="who seat fish" data-say={say('fish')} aria-label="A goldfish in a bowl"><Chair /><picture><source media="(prefers-reduced-motion: reduce)" srcset="/art/goldfish-still.webp" /><img src="/art/goldfish.webp" alt="" width="290" height="284" /></picture></button>
+      <button class="who seat fish" data-say={say('fish')} data-play aria-label="A goldfish in a bowl. Play Goldfish Problems, a movie by Rafe Israel."><Chair /><picture><source media="(prefers-reduced-motion: reduce)" srcset="/art/goldfish-still.webp" /><img src="/art/goldfish.webp" alt="" width="290" height="284" /></picture></button>
       <a class="who table" href="/reading/" data-say={say('table')}>
         <svg viewBox="0 0 300 305" aria-hidden="true">
           <path d="M34 200L22 300h13l18-100zM266 200l12 100h-13l-18-100z" fill="#4c2f17"/>
@@ -76,6 +76,10 @@ const say = (k) => JSON.stringify(says[k]);
     </div>
     <p class="bubble" role="status" hidden></p>
   </main>
+  <dialog class="movie" aria-label="Goldfish Problems">
+    <video src="/goldfish-problems.mp4" width="720" height="1280" controls playsinline preload="none"></video>
+    <button type="button" data-close>Close</button>
+  </dialog>
 </Page>
 
 <style>
@@ -115,11 +119,21 @@ const say = (k) => JSON.stringify(says[k]);
   .tv { right: calc(var(--u) * 398); top: calc(var(--u) * 78); width: calc(var(--u) * 276); padding: calc(var(--u) * 10) calc(var(--u) * 10) calc(var(--u) * 18); border-radius: calc(var(--u) * 9); background: #14201e; box-shadow: calc(var(--u) * 7) calc(var(--u) * 8) 0 #8fb5a7; }
   .tv::after { content: ''; position: absolute; right: 5%; bottom: calc(var(--u) * 6); width: calc(var(--u) * 6); height: calc(var(--u) * 6); border-radius: 50%; background: #ff5a36; }
   .screen { position: relative; display: block; overflow: hidden; }
-  .screen b { position: absolute; inset: 0; display: grid; place-items: center; background: #2546d2; color: #fff; font-size: calc(var(--u) * 35); font-weight: 600; letter-spacing: -.02em; animation: air 16s step-end infinite; }
-  .who .trees { position: absolute; inset: 0; height: 100%; object-fit: cover; animation: trees 16s step-end infinite; }
-  /* The channels: Coming soon, then the trees, then the couch. */
-  @keyframes air { 0% { visibility: visible; } 28%, 100% { visibility: hidden; } }
-  @keyframes trees { 0% { visibility: visible; } 72%, 100% { visibility: hidden; } }
+  .screen b { position: absolute; inset: 0; display: grid; place-items: center; background: #2546d2; color: #fff; font-size: calc(var(--u) * 35); font-weight: 600; letter-spacing: -.02em; animation: air 21s step-end infinite; }
+  .who .trees { position: absolute; inset: 0; height: 100%; object-fit: cover; animation: trees 21s step-end infinite; }
+  .screen .title { position: absolute; inset: 0; background: #fff; animation: title 21s step-end infinite; }
+  .screen .title img { width: 86%; height: 86%; margin: 0 auto; object-fit: contain; }
+  .title svg { position: absolute; right: 2.5%; bottom: 4%; width: 11%; }
+  /* The channels: Coming soon, Goldfish Problems, the trees, the couch. */
+  @keyframes air { 0% { visibility: visible; } 19%, 100% { visibility: hidden; } }
+  @keyframes title { 0% { visibility: visible; } 47.6%, 100% { visibility: hidden; } }
+  @keyframes trees { 0% { visibility: visible; } 82%, 100% { visibility: hidden; } }
+  [data-play] { cursor: pointer; }
+  .movie { position: fixed; inset: 0; margin: auto; padding: 0; border: calc(var(--m) * 1.4) solid #14201e; border-radius: calc(var(--m) * 1.6); --m: min(1vh, 1.6vw); background: #14201e; overflow: visible; }
+  .movie::backdrop { background: rgba(16, 35, 31, .82); }
+  .movie video { display: block; height: min(82svh, 158vw); width: auto; aspect-ratio: 9 / 16; background: #fff; }
+  .movie button { position: absolute; right: 0; bottom: calc(100% + 1.6vh); padding: 6px 2px; border: 0; background: none; color: #fff; font: 600 19px 'Hanken Grotesk Variable', Arial, sans-serif; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+  .movie button:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
   .window { right: calc(var(--u) * 64); top: calc(var(--u) * 54); width: calc(var(--u) * 300); height: calc(var(--u) * 268); border: calc(var(--u) * 8) solid #f1f4ea; border-bottom: 0; }
   .window svg { position: absolute; inset: 0; width: 100%; height: 100%; }
   .window :global(img) { position: absolute; bottom: 0; left: 1%; width: 53%; }
@@ -172,7 +186,7 @@ const say = (k) => JSON.stringify(says[k]);
   }
   /* No pointer to open it with, so it is already open. */
   @media (hover: none) { .cover { transform: matrix(0.6187, -0.4095, -0.3107, 0.6663, 38.0994, 40.9215); } .leaf { transform: matrix(0.9012, -0.1553, -0.0805, 0.8734, 9.8776, 15.5220); } }
-  @media (prefers-reduced-motion: reduce) { .second, .bubble, .screen b, .who .trees { animation: none; } .case { transition: none; } .cover, .leaf { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .second, .bubble, .screen b { display: none; } .screen .title, .who .trees { animation: none; } .case { transition: none; } .cover, .leaf { transition: none; } }
 </style>
 
 <script>
@@ -201,10 +215,22 @@ const say = (k) => JSON.stringify(says[k]);
   };
   const hush = () => { who = null; bubble.hidden = true; };
 
+  const movie = document.querySelector<HTMLDialogElement>('.movie')!;
+  const video = movie.querySelector('video')!;
+  const play = () => { hush(); movie.showModal(); video.currentTime = 0; video.play().catch(() => {}); };
+  video.addEventListener('ended', () => movie.close());
+  movie.addEventListener('close', () => video.pause());
+  movie.addEventListener('click', (e) => { if (e.target === movie || (e.target as HTMLElement).closest('[data-close]')) movie.close(); });
+
   room.querySelectorAll<HTMLElement>('[data-say]').forEach((el) => {
     el.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') speak(el); });
     el.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hush(); });
-    if (el.tagName === 'BUTTON') el.addEventListener('click', () => speak(el));
+    if ('play' in el.dataset) el.addEventListener('click', (e) => {
+      // With a mouse the bubble is already up, so a click plays. A finger hears the fish out first.
+      const touch = (e as PointerEvent).pointerType === 'touch';
+      if (touch && el.classList.contains('fish') && who !== el) speak(el); else play();
+    });
+    else if (el.tagName === 'BUTTON') el.addEventListener('click', () => speak(el));
     else el.addEventListener('focus', () => { if (el.matches(':focus-visible')) speak(el); });
     el.addEventListener('blur', () => { if (who === el) hush(); });
   });

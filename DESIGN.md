@@ -73,7 +73,7 @@ Every character is from a skit of Rafe's that isn't out yet. They are waiting fo
 - Everyone is always in full color. No color effect, no dimming.
 - Point at someone (tap on a phone) and a speech bubble says some version of "wait". It changes each time.
 - **Every line is word for word from Rafe's texts.** The one exception is the goldfish: he wants to get out, in lines Orly asked for.
-- **The TV** has three channels: "Coming soon", two palm trees swaying, then the couch guys. The trees are Rafe's own frames from a stretch with no dialogue. Never show that video's title or words.
+- **The TV** has four channels: "Coming soon", the Goldfish Problems title card with a play button, two palm trees swaying, the couch guys. Clicking the TV or the goldfish plays Goldfish Problems with sound, and the room comes back when it ends. The trees are Rafe's own frames from a stretch with no dialogue. Never show that video's title or words.
 - **The car picture** hangs under the TV. It is one of Rafe's drawings, frame and all. It says nothing. No room for it on phones.
 - **The goldfish** is from "Goldfish Problems". His chair plays Rafe's own 12 drawn frames at Rafe's speed (6 a second). Nothing about the swim is ours. Salt and Pepper share a chair to make room.
 - Remy works the office window. Behind him is Rafe's door with the light on. Rafe himself is never shown.
