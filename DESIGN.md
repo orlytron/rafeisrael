@@ -21,19 +21,21 @@ There is a table of reading material (while you wait). Reading is what the site 
 
 ## Placeholder, not approved
 - The 15 article ideas and headlines in `src/reading/`.
-- The "L" on One Sec. Rafe conceded that one in the thread. Idea: every article ends with a W or an L.
 
 ## The magazine: style guide
-It is a punk zine run off on a photocopier. Writing first, one picture each, very little else.
+It is a punk zine. Writing first. The pictures change style from page to page; the type never does.
 - **Hover is the poster.** One picture and one line from Rafe. Never the article.
-- **Click is the article.** The page turns. Poster on the left, the whole piece on the right.
+- **Click is the article.** The page turns, and something he texted gets taped over the poster.
 - **Length.** One page, about 200 words. If a screen is too short, a "More" arrow shows.
-- **Picture.** One per article, only if it makes sense. Always black ink with visible dots on one flat paper color. Run it through `tools/xerox.py`. Rafe's own drawings come first.
-- **No picture yet?** Plain colored paper with his line at the top.
-- **Line.** On white pasted strips, lower case and punctuation exactly as he texted it.
-- **Type.** Hanken Grotesk only. Headline, body, nothing else. No ransom notes, no fake tape, no scribbles, no tilted boxes.
-- **Color.** One paper color per page, from Rafe's palette. Text pages are white.
-- **Ending.** A final score, W or L.
+- **Pictures are found, not generated.** First choice: things Rafe texted Orly. Then his own drawings. No image generation.
+- **Mix the treatments.** Photocopy (black dots on one paper color, `tools/xerox.py`), full color, a photo taped in, a GIF taped in. Neighbors in the contents should not match.
+- **Tape is for something real he sent.** One taped thing per article, slightly crooked. No fake scribbles or ransom-note type.
+- **Line.** On white pasted strips, exactly as he texted it.
+- **Type.** Hanken Grotesk only.
+- **Ending.** A ruling in plain words: who won, then what was decided. "Ruling: Orly wins. One sec does not mean a few hours." Never just a W or an L.
+
+## Before launch
+`public/found/` holds other people's work (a game screenshot, two GIFs). Fine behind the password. Clear or swap each one before the site is public.
 
 ## Rafe's voice
 Taken from his texts with Orly. He argues like a sports commentator, not a professor: ranks things, borrows sports terms, makes a real case for something small, and takes the L when he loses. Short sentences. A touch of Gen Z, never overt: his slang shows up in the poster line, not all over the article. He is amused, never angry. That is the difference from Erick.

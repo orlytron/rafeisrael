@@ -29,7 +29,7 @@ import { reading } from '../../data-reading.js';
   ol { list-style: none; margin: 0; padding: 0; flex: 1; display: flex; flex-direction: column; border-bottom: 1px solid #0d0d0d; }
   li { flex: 1; border-top: 1px solid #0d0d0d; display: flex; }
   li a { flex: 1; display: grid; grid-template-columns: 2em 1fr auto; align-items: center; text-decoration: none; font-weight: 600; font-size: calc(var(--p) * .037); line-height: 1.1; letter-spacing: -.01em; }
-  li b { font-weight: 500; font-variant-numeric: tabular-nums; } li i { font-style: normal; }
+  li b { font-weight: 500; font-variant-numeric: tabular-nums; } li i { font-style: normal; font-weight: 500; }
   li a span { transition: translate .35s cubic-bezier(.22, 1, .36, 1); }
   li a:focus-visible span { translate: .5em 0; }
   @media (hover: hover) { li a:hover span { translate: .5em 0; } }
@@ -52,7 +52,7 @@ import { reading } from '../../data-reading.js';
   @media (prefers-reduced-motion: reduce) { .open, .page.left { animation: none; } li a span, .hold, .turn { transition: none; } }
 </style>
 <script>
-  import '../../reading.css';
+  import { play } from '../../play';
   const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
   const left = $('[data-left]'), cover = $('[data-cover]'), turn = $('[data-turn]'), back = $('[data-back]');
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -64,12 +64,16 @@ import { reading } from '../../data-reading.js';
     const d = document.createElement('div');
     d.className = `poster${image ? '' : ' bare'}${line!.length > 44 ? ' long' : ''}`;
     d.style.background = color!;
-    if (image) { const i = new Image(); i.alt = ''; i.src = `/zine/${image}.webp`; d.append(i); }
+    if (image?.endsWith('.mp4')) {
+      const v = document.createElement('video');
+      Object.assign(v, { src: `/found/${image}`, muted: true, loop: true, playsInline: true, className: 'low' });
+      v.dataset.loop = ''; d.classList.add('top'); d.append(v); play(d);
+    } else if (image) { const i = new Image(); i.alt = ''; i.src = `/zine/${image}.webp`; d.append(i); }
     const q = document.createElement('q'), s = document.createElement('span');
     s.textContent = line!; q.append(s); d.append(q);
     return d;
   };
-  document.querySelectorAll<HTMLElement>('[data-image]').forEach((a) => { if (wide()) new Image().src = `/zine/${a.dataset.image}.webp`; });
+  document.querySelectorAll<HTMLElement>('[data-image]').forEach((a) => { if (wide() && !a.dataset.image!.endsWith('.mp4')) new Image().src = `/zine/${a.dataset.image}.webp`; });
   const show = (a: HTMLElement) => { cover.classList.add('gone'); left.replaceChildren(facing(a)); };
   document.querySelectorAll<HTMLAnchorElement>('[data-line]').forEach((a) => {
     a.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') show(a); });
