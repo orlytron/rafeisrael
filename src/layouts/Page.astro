@@ -1,0 +1,24 @@
+---
+import '@fontsource-variable/hanken-grotesk';
+const { title, description, bg = '#b9d8cc' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, viewport-fit=cover" />
+    <!-- Remove noindex at launch. -->
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content={bg} />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body style={`background:${bg}`}><slot /></body>
+</html>
+<style is:global>
+  * { box-sizing: border-box; }
+  body { margin: 0; color: #17302c; font-family: 'Hanken Grotesk Variable', Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  img { display: block; }
+  a { color: inherit; }
+  a:focus-visible { outline: 4px solid #1a35ff; outline-offset: 4px; }
+</style>

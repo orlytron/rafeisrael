@@ -1,12 +1,87 @@
 ---
+import Page from '../layouts/Page.astro';
 ---
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta name="robots" content="noindex" />
-    <title>Rafe Israel</title>
-  </head>
-  <body><h1>Rafe Israel</h1></body>
-</html>
+<Page title="Rafe Israel" description="Rafe Israel will be with you shortly.">
+  <main class="room">
+    <div class="dado"></div><div class="floor"></div>
+    <header><h1>Rafe Israel</h1><p>will be with you shortly.</p></header>
+
+    <a class="who birds" href="/the-birds/" aria-label="The birds">
+      <img class="wire" src="/art/wire.webp" alt="" width="686" height="271" />
+      <img class="b1" src="/art/bird-left.webp" alt="" width="224" height="496" />
+      <img class="b2" src="/art/bird-right.webp" alt="" width="216" height="492" />
+    </a>
+    <svg class="clock" viewBox="0 0 170 170" role="img" aria-label="A wall clock">
+      <circle cx="88" cy="90" r="78" fill="#8fb5a7"/><circle cx="82" cy="82" r="78" fill="#17302c"/><circle cx="82" cy="82" r="68" fill="#fff"/>
+      <path d="M82 22v12M82 130v12M22 82h12M130 82h12" stroke="#17302c" stroke-width="6"/>
+      <path d="M82 82L58 54M82 82l42-20" stroke="#17302c" stroke-width="7" stroke-linecap="round"/>
+      <path class="second" d="M82 82l-8 52" stroke="#d2491c" stroke-width="3"/>
+    </svg>
+
+    <a class="who remy" href="/remy/" aria-label="Remy"><img src="/art/remy.webp" alt="" width="265" height="405" /></a>
+    <img class="desk" src="/art/desk.webp" alt="" width="838" height="576" />
+    <a class="who shakers" href="/salt-and-pepper/" aria-label="Salt and pepper">
+      <img src="/art/salt.webp" alt="" width="207" height="438" /><img src="/art/pepper.webp" alt="" width="205" height="431" />
+    </a>
+    <i class="shadow s-couch"></i>
+    <a class="who couch" href="/the-couch/" aria-label="The couch"><img src="/art/couch.webp" alt="" width="806" height="396" /></a>
+    <i class="shadow s-bench"></i>
+    <a class="who bench" href="/the-bench/" aria-label="The bench"><img src="/art/bench.webp" alt="" width="499" height="446" /></a>
+  </main>
+</Page>
+
+<style>
+  /* One unit = one pixel of the approved 1440 x 860 design. Everything stands on the floor. */
+  .room { --u: min(100vw / 1440, 100svh / 860); --floor: calc(var(--u) * 140); --dado: calc(var(--u) * 250);
+    position: relative; height: 100svh; overflow: hidden; background: #b9d8cc; }
+  .room > * { position: absolute; }
+  .floor { inset: auto 0 0; height: var(--floor); background: #d8cfb8; }
+  .dado { inset: auto 0 var(--floor); height: var(--dado); background: #6fa393;
+    border-top: calc(var(--u) * 12) solid #f1f4ea; border-bottom: calc(var(--u) * 16) solid #2f5a4e; }
+  header { left: calc(var(--u) * 72); top: calc(var(--u) * 64); }
+  h1 { margin: 0; font-size: calc(var(--u) * 112); line-height: 1; font-weight: 600; letter-spacing: -.03em; white-space: nowrap; }
+  header p { margin: calc(var(--u) * 14) 0 0 calc(var(--u) * 6); font-size: max(17px, calc(var(--u) * 34)); font-weight: 500; line-height: 1.2; }
+
+  .who { display: block; }
+  .who img, .desk { width: 100%; height: auto; }
+  @media (hover: hover) { .who:hover { translate: 0 calc(var(--u) * -8); } }
+
+  .birds { --b: calc(var(--u) * .656); right: 0; top: calc(var(--u) * 34); width: calc(var(--b) * 686); height: calc(var(--b) * 271); }
+  .birds img { position: absolute; }
+  .birds .wire { inset: 0; mix-blend-mode: multiply; }
+  .birds .b1 { left: calc(var(--b) * 24); top: calc(var(--b) * 15); width: calc(var(--b) * 112); }
+  .birds .b2 { left: calc(var(--b) * 226); top: calc(var(--b) * 23); width: calc(var(--b) * 108); }
+  .birds:hover { translate: none; }
+  .clock { right: calc(var(--u) * 424); top: calc(var(--u) * 76); width: calc(var(--u) * 170); }
+  .second { transform-origin: 82px 82px; animation: stuck 2s step-end infinite; }
+  @keyframes stuck { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(6deg); } }
+
+  .remy { left: calc(50% - var(--u) * 164); bottom: calc(var(--u) * 346); width: calc(var(--u) * 142); }
+  .desk { left: calc(50% - var(--u) * 200); bottom: calc(var(--u) * 118); width: calc(var(--u) * 336); border: max(2px, calc(var(--u) * 3)) solid #0d0d0d; }
+  .shakers { left: calc(50% + var(--u) * 2); bottom: calc(var(--u) * 346); width: calc(var(--u) * 120); display: flex; gap: 8%; align-items: flex-end; }
+  .shakers img { width: 46%; }
+  .bench { left: calc(var(--u) * 60); bottom: calc(var(--u) * 55); width: calc(var(--u) * 440); }
+  .couch { right: 0; bottom: calc(var(--u) * 64); width: calc(var(--u) * 614); }
+  .shadow { background: #b8ad92; height: calc(var(--u) * 18); }
+  .s-bench { left: calc(var(--u) * 84); bottom: calc(var(--u) * 50); width: calc(var(--u) * 400); }
+  .s-couch { right: 0; bottom: calc(var(--u) * 80); width: calc(var(--u) * 590); }
+
+  /* Phones and anything taller than it is wide: the room gets deeper instead of smaller. */
+  @media (max-aspect-ratio: 1/1) {
+    .room { --u: min(100vw / 390, 100svh / 800); --floor: calc(var(--u) * 424); --dado: calc(var(--u) * 116); }
+    .dado { border-top-width: calc(var(--u) * 6); border-bottom-width: calc(var(--u) * 8); }
+    header { left: calc(var(--u) * 20); top: calc(var(--u) * 20); }
+    h1 { font-size: calc(var(--u) * 62); }
+    header p { margin: calc(var(--u) * 6) 0 0 calc(var(--u) * 3); font-size: calc(var(--u) * 21); }
+    .birds { --b: calc(var(--u) * .3); right: calc(var(--u) * -78); top: auto; bottom: calc(var(--u) * 583); }
+    .clock { right: calc(var(--u) * 122); top: auto; bottom: calc(var(--u) * 572); width: calc(var(--u) * 78); }
+    .remy { left: calc(var(--u) * 40); bottom: calc(var(--u) * 539); width: calc(var(--u) * 86); }
+    .desk { left: calc(var(--u) * 20); bottom: calc(var(--u) * 404); width: calc(var(--u) * 196); }
+    .shakers { left: calc(var(--u) * 134); bottom: calc(var(--u) * 538); width: calc(var(--u) * 70); }
+    .couch { width: calc(var(--u) * 336); bottom: calc(var(--u) * 262); }
+    .s-couch { width: calc(var(--u) * 318); bottom: calc(var(--u) * 268); height: calc(var(--u) * 12); }
+    .bench { left: calc(var(--u) * 16); bottom: calc(var(--u) * 24); width: calc(var(--u) * 290); }
+    .s-bench { left: calc(var(--u) * 30); bottom: calc(var(--u) * 20); width: calc(var(--u) * 264); height: calc(var(--u) * 12); }
+  }
+  @media (prefers-reduced-motion: reduce) { .second { animation: none; } }
+</style>
