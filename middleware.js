@@ -1,7 +1,7 @@
 // Password page for the whole site. Runs on Vercel before any file is served.
 // The password lives in the SITE_PASSWORD environment variable.
 // If the variable is missing, the site stays locked.
-// To launch: delete this file, and update public/robots.txt and the noindex tag.
+// To launch: delete this file and set LIVE to true in src/launch.js.
 const COOKIE = 'gate';
 
 async function token(password) {

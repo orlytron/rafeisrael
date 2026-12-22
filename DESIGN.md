@@ -40,9 +40,16 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 
 ## Before launch
 `public/found/` holds other people's pictures. Fine behind the password. Clear or swap each before the site is public.
-- Most likely to be a problem: Wiggles still, GTA 6 shot, Someday GIF, fish hammer photo.
-- Check who took it: gorilla, salt in hands, foul pole, white elephant, plane, kid on the plane (a stranger's child: license or reshoot), goat farmer (a real person), coach portrait, Type Shit hat, candle, lamp, Ronaldo bust, pretzel stand, couch in plastic, soda machine, Drake CDs, baguettes.
+- Most likely to be a problem: Wiggles still, GTA 6 shot, fish hammer photo.
+- Check who took it: gorilla, salt in hands, foul pole, white elephant, plane, plane window, pocket watch, goat farmer (a real person), coach portrait, Type Shit hat, candle, lamp, Ronaldo bust, pretzel stand, couch in plastic, soda machine, Drake CDs, baguettes.
 - Lowest risk: the Franz Ferdinand car (1914).
+
+### The switch
+Orly has decided Rafe finds this himself, publicly. Do not suggest showing him first.
+1. Set `LIVE` to true in `src/launch.js` and delete `middleware.js`. That opens robots.txt and removes noindex.
+2. Add the site in Google Search Console and submit `/sitemap.xml`.
+3. Orly links to it from his own site. Never from anything of Rafe's.
+Search descriptions say the articles are fiction. They never say "by Rafe Israel".
 
 ## Rafe's voice
 Each article is a small tale, closer to Chaucer than to an opinion column. Rafe is the narrator. He is completely sure of himself, he sees everyone else clearly, and the story catches him out anyway.

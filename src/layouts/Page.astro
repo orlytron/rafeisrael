@@ -1,17 +1,28 @@
 ---
 import '@fontsource-variable/hanken-grotesk';
+import { LIVE } from '../launch.js';
 const { title, description, bg = '#b9d8cc' } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+// True facts only: whose name is on the site.
+const about = { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Rafe Israel', url: new URL('/', Astro.site).href, about: { '@type': 'Person', name: 'Rafe Israel' } };
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, viewport-fit=cover" />
-    <!-- Remove noindex at launch. -->
-    <meta name="robots" content="noindex" />
+    {!LIVE && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={url} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <meta name="theme-color" content={bg} />
     <meta name="description" content={description} />
     <title>{title}</title>
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:image" content={new URL('/share.png', Astro.site).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+    {Astro.url.pathname === '/' && <script type="application/ld+json" set:html={JSON.stringify(about)} />}
   </head>
   <body style={`background:${bg}`}><slot /></body>
 </html>

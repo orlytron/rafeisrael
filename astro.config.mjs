@@ -1,3 +1,4 @@
 import { defineConfig } from 'astro/config';
 
-export default defineConfig({ site: 'https://rafeisrael.com' });
+// The bare domain redirects to www, so www is the address search engines should use.
+export default defineConfig({ site: 'https://www.rafeisrael.com' });

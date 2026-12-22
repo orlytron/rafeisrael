@@ -6,7 +6,7 @@ import { issues, issueUrl } from '../../data-reading.js';
 export const getStaticPaths = () => issues.flatMap(({ articles }) => articles.map((a, i) => ({ params: { slug: a.slug }, props: { a, next: articles[(i + 1) % articles.length] } })));
 const { a, next } = Astro.props;
 ---
-<Page title={`${a.title} | Rafe Israel`} description={`${a.title}, by Rafe Israel.`} bg="#8a5a34">
+<Page title={`${a.title} | Rafe Israel`} description={`${a.title}. From the reading material at RafeIsrael.com. This article is fiction.`} bg="#8a5a34">
   <main class="table-top">
     <nav class="bar"><a href={issueUrl(a.issue)}>Contents</a><a href={`/reading/${next.slug}/`}>Next page</a></nav>
     <div class="spread">

@@ -4,8 +4,8 @@ line: "One sec gives you at the very least a minute and at maximum a few hours"
 source: "Rafe to Orly, 2025-11-16. Line is word for word."
 color: "#e2e64f"
 result: "L"
-photo: someday.mp4
-ratio: 1.818
+photo: watch-sand.webp
+ratio: 1.186
 verdict: "My brother got me on “a” versus “one.” From now on, if I mean later, I’m saying later."
 order: 4
 ---

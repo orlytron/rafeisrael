@@ -4,8 +4,8 @@ line: "So far he seems chill tho. Something to keep an eye on."
 source: "Rafe to Orly, 2023-07-05. Line is word for word."
 color: "#6caae4"
 result: "W"
-photo: kid.webp
-ratio: 0.883
+photo: plane-window.webp
+ratio: 1.333
 verdict: "He got my eye right. At the bottom his mom had helped him write, “So far he seems chill.”"
 issue: 2
 order: 10

@@ -8,7 +8,7 @@ const reading = issue.articles;
 const others = issues.filter((i) => i.n !== issue.n);
 const w = reading.filter((a) => a.result === 'W').length, l = reading.length - w;
 ---
-<Page title={`Reading material, Issue ${issue.n} | Rafe Israel`} description="Reading material by Rafe Israel." bg="#8a5a34">
+<Page title={`Reading material, Issue ${issue.n} | Rafe Israel`} description={`Issue ${issue.n} of the reading material at RafeIsrael.com. The articles are fiction.`} bg="#8a5a34">
   <main class="table-top">
     <nav class="bar"><a href="/">Rafe Israel</a>{others.map((i) => <a href={issueUrl(i.n)}>Issue {i.n}</a>)}</nav>
     <div class="spread" data-spread>
