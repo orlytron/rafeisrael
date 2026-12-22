@@ -2,12 +2,12 @@
 title: "Ask Five Strangers"
 line: "Taking it to the public."
 source: "Rafe to Orly, 2023-11-21. Line is word for word."
-color: "#4ba774"
+color: "#e23d94"
 result: "L"
 photo: haircut.webp
 ratio: 0.822
-verdict: "I asked five people and still didn’t have an answer. I should’ve just gotten the haircut."
-order: 12
+verdict: "Five strangers and no answer. One of them still texts me. He got the haircut."
+order: 13
 ---
 
 I needed to know if I needed a haircut. You can't ask your friends, because they've gotten used to you. You can't ask your family, because they've got an agenda. You need an unbiased opinion.
@@ -16,8 +16,14 @@ So I took it to the public. I sent a video of my head to five random phone numbe
 
 Mixed results.
 
-I brought America a yes or no question, and America was split. These people had nothing in common. One of them could've been a barber. One of them could've been at a funeral. They all stopped what they were doing and looked at my hair, and they still couldn't get there as a group.
+The first one said yes. The second one said no. So far that's a democracy.
 
-So I learned two things. One, there's no such thing as an unbiased opinion on a haircut, even from a guy who's never met your head.
+The third one said, "Who is this?" I said it shouldn't matter. I said that's what makes it unbiased. He said, "Is this Kevin?" and I could tell he wanted it to be Kevin.
 
-Two, if you're texting five strangers to ask if you need a haircut, you need a haircut.
+The fourth one sent a thumbs up, and I still don't know to which part.
+
+The fifth one didn't say anything about my hair. He sent a picture of his own. No message. It was a bad picture, taken from above, in a bathroom, and I looked at it for a long time. This man had been waiting for somebody to ask.
+
+I wrote back, "I think you know."
+
+He said, "Yeah."

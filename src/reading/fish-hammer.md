@@ -6,7 +6,7 @@ color: "#6caae4"
 result: "W"
 photo: fish-hammer.webp
 ratio: 1.399
-verdict: "My brother went from “you’re kidding” to telling me how to save up for it in under an hour."
+verdict: "I need a hammer to get the money to get the hammer. That’s the best reason to own one I’ve heard yet."
 order: 2
 ---
 
@@ -16,10 +16,10 @@ Materialism isn't the way to happiness, but this is such a flex.
 
 Here's how it goes. I'm hammering. I turn around to someone behind me and say, "Yo, I bought this fish hammer for $3,500. There's only two known to man." They say, "Whoa. Do you even hammer like that?" And I say, "Nah, not even."
 
-I don't even use hammers. I think that adds to it. A carpenter with a nice hammer is a guy at work. I'd just be the guy who has a sick hammer.
+I don't even use hammers. I think that adds to it. A carpenter with a nice hammer is a guy at work. I'd just be the guy who has a sick hammer. I could have it on my hip every day. If Rick Rubin saw me with that hammer on my hip, he'd have to be like, that kid is rare.
 
-I could have it on my hip every day. If Rick Rubin saw me with that hammer on my hip, he'd have to be like, that kid is rare.
+A man with a workshop told me he could make me one for half the price. He had the apron and everything. I said sure, and then there'd be three. He didn't have an answer for that. He went back to his birdhouse.
 
-My brother says I could get one made for half the price. Sure, and then there'd be three.
+So I'm saving up in a jar. Every time I buy lunch, the change goes in. When it's full, I smash the jar with a hammer.
 
-He also says to put a jar on the fridge, fill it with cash, and break it with my old hammer, and that's the last time I ever use a basic hammer. That's a great plan. I don't have an old hammer.
+It's a great plan. I don't have a hammer.

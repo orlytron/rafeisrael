@@ -6,7 +6,7 @@ color: "#e23d94"
 result: "W"
 photo: gta.webp
 ratio: 0.898
-verdict: "GTA 6 was late twice and I was playing it on day one. I don’t even remember being mad."
+verdict: "This article was due in the spring. You’re reading it now, and you seem happy to see it."
 order: 1
 ---
 
@@ -18,6 +18,6 @@ Nobody has ever been hyped for something that showed up on time. On time is a de
 
 There is one rule. You have to show up eventually. If you delay something forever, that's not hype, that's a thing you didn't do.
 
-My brother says none of this helps if the game is bad. Fair. I'd still delay it. Worst case, nobody finds out for another six months.
+There's always a guy who says none of this helps if the game is bad. Fair. I'd still delay it. Worst case, nobody finds out for another six months.
 
 So if you're waiting on me right now, I'm not late. You're in the hype window.

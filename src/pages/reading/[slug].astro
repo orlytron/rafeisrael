@@ -27,7 +27,10 @@ const { a, next } = Astro.props;
   article .verdict { margin: calc(var(--p) * .03) 0 0; padding-top: calc(var(--p) * .026); border-top: 1px solid #0d0d0d; display: grid; grid-template-columns: auto 1fr; gap: calc(var(--p) * .032); align-items: center; font-weight: 600; line-height: 1.32; }
   .verdict b { font-size: calc(var(--p) * .105); line-height: .8; font-weight: 400; }
   .note { position: absolute; left: 6%; bottom: 1.4%; margin: 0; font-size: 13px; }
-  button { position: absolute; right: calc(var(--p) * .08); bottom: 14px; padding: 8px 14px; border: 0; background: #0d0d0d; color: #fff; font: 600 16px 'Hanken Grotesk Variable', Arial, sans-serif; cursor: pointer; }
+  /* A strip along the bottom keeps the verdict hidden until you get there. */
+  button { position: absolute; left: 0; right: 0; bottom: 0; height: 58px; padding: 0 calc(var(--p) * .08); border: 0; background: #fdfdfb; color: #0d0d0d; font: 600 17px 'Hanken Grotesk Variable', Arial, sans-serif; text-align: left; cursor: pointer; }
+  button[hidden] { display: none; }
+  button:focus-visible { outline: 4px solid #1a35ff; outline-offset: -4px; }
   @media (max-aspect-ratio: 1/1) { .page.left { aspect-ratio: .9; } article { height: auto; overflow: visible; min-height: 44svh; padding: 24px 20px 30px; font-size: 18px; } article .verdict { margin-top: 14px; padding-top: 18px; gap: 16px; }
     .verdict b { font-size: 46px; } h1.longer { font-size: 32px; } }
 </style>

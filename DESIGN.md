@@ -39,7 +39,12 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 `public/found/` holds other people's work (a game screenshot, two GIFs). Fine behind the password. Clear or swap each one before the site is public.
 
 ## Rafe's voice
-Taken from his texts with Orly. He argues like a sports commentator, not a professor: ranks things, borrows sports terms, makes a real case for something small, and takes the L when he loses. Short sentences. A touch of Gen Z, never overt: his slang shows up in the poster line, not all over the article. He is amused, never angry. That is the difference from Erick.
+Each article is a small tale, closer to Chaucer than to an opinion column. Rafe is the narrator. He is completely sure of himself, he sees everyone else clearly, and the story catches him out anyway.
+- **Start from something he really said.** The opinion and the poster line come from his texts. The tale around it is invented.
+- **He plays against the world, himself or the situation.** Not against Orly. Orly appears in two at most: One Sec and It's Just France, and he wins both.
+- **Fill it with types.** The man at the fire, the guy in the vest, the scarf, Denise. One telling detail each. Never real friends or family.
+- **End the tale on the turn.** Then the W or L says what it cost or won, and it can be ironic.
+- Off the hip. Short sentences. A touch of Gen Z, never overt. He is amused, never angry.
 
 ## Adding an article
 Each file in `src/reading/` is one article. `line` is word for word from his texts and `source` says when. The text goes below the second `---`. With no text, the page says "Not written yet."

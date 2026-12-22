@@ -7,7 +7,7 @@ result: "L"
 photo: someday.mp4
 ratio: 1.818
 verdict: "My brother got me on “a” versus “one.” From now on, if I mean later, I’m saying later."
-order: 5
+order: 4
 ---
 
 I told my brother one sec at 9:26. At 9:45 I told him for sure, one sec. At 10:04 he said one sec is misleading.

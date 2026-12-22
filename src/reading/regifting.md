@@ -2,20 +2,22 @@
 title: "Regifting Is a Cardinal Sin"
 line: "I would never"
 source: "Rafe to Orly, 2023-12-21. Line is word for word."
-color: "#e2e64f"
-result: "W"
-verdict: "I showed up with something I actually picked out, and no soap changed hands."
-order: 11
+color: "#b9fdcd"
+result: "L"
+verdict: "Denise got her fondue set back. I have to live with that, and so does Denise."
+order: 12
 ---
 
 Regifting is a cardinal sin. I would never.
 
-I had a white elephant coming up, so I went to Goodwill to find something. My brother said I could just give a bunch of soap. We both knew where that soap came from. Absolutely not.
+I had a white elephant coming up. The easy thing is to go in your closet, where the soap is. Everybody's got the soap. Somebody stood in a store, thought about you, and landed on soap. That's between you and them. You can't make it someone else's problem.
 
-When somebody gives you soap, that's between you and them. They stood in a store, they thought about you, and they landed on soap. You have to live with that. You can't make it someone else's problem.
+So I went to Goodwill like an honest man. I took my time. There was a lamp shaped like a goose, and I respected it, but it wasn't right. And then I found a fondue set. Still in the box. Still taped. Somebody out there had never even opened it. I thought, what kind of person gets a fondue set and doesn't open it.
 
-I know what you're going to say. Everything at Goodwill belonged to somebody, and half of it was probably a gift. So isn't that regifting with extra steps?
+I wrapped it. I did the corners. I walked into that party better than everyone.
 
-No, because Goodwill is a reset. It goes through those doors and it's nobody's. It gets a new sticker. It gets a second chance.
+I told them so. I gave a short talk about the soap.
 
-And I went there. I looked around. I picked the one. That's a gift. The other thing is moving soap.
+A woman named Denise picked mine. She unwrapped it and got quiet. She turned the box over and there was a little card taped to the bottom, and she read it out loud, because she's a nice person and she thought it was from me.
+
+It said, "Merry Christmas, Denise."
