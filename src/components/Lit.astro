@@ -1,8 +1,0 @@
----
-// A drawing in one ink. Color opens over it from where the cursor came in.
-const { art, w, h, class: cls } = Astro.props;
----
-<span class:list={['lit', cls]}>
-  <img src={`/art/${art}-ink.webp`} alt="" width={w} height={h} />
-  <img class="color" src={`/art/${art}.webp`} alt="" width={w} height={h} />
-</span>

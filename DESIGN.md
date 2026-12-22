@@ -8,14 +8,15 @@ There is a table of reading material (while you wait). Reading is what the site 
 
 ## Approved
 - The waiting room as the homepage, plain style, orange chairs.
-- Characters light up on hover but are not links. They are just who is there.
-- Salt and pepper small in their chairs. Remy in the window. The couch guys in a picture.
+- Characters speak on hover but are not links. They are just who is there.
+- Salt and pepper very small in their chairs. Remy in the window. The couch guys in a picture.
 - A stack of magazines on a table labeled "Reading material (while you wait)". It is the only link on the homepage.
 - Articles written by Orly on behalf of Rafe. The voice of "Delay Everything" is approved.
 - The magazine opening on the table to a contents page.
 - The site is a surprise. It stays behind the password and out of search until Orly says otherwise.
 
 ## Rejected
+- Characters turning from ink to color on hover, and the room dimming.
 - Articles in the characters' voices, and a sign that answers each character.
 - A page for each character.
 
@@ -53,10 +54,14 @@ Each file in `src/reading/` is one article. `line` is word for word from his tex
 - Leave out family, friends by name, dating, work, health, money and anything a stranger could hold against him.
 - Every article carries the line "This article is fiction."
 
-## Hover
-- At rest every character is drawn in one ink on white. The chairs are the color.
-- Pointing at one opens its real color from where the cursor came in and dims the room. Pairs light together.
-- Touch screens have no hover, so everyone is in color.
+## The waiting room
+Every character is from a skit of Rafe's that isn't out yet. They are waiting for him to finish it. That is what the whole room is about.
+- Everyone is always in full color. No color effect, no dimming.
+- Point at someone (tap on a phone) and a speech bubble says some version of "wait". It changes each time.
+- **Every line is word for word from Rafe's texts.** Nothing written by us.
+- Remy works the office window. Behind him is Rafe's door with the light on. Rafe himself is never shown.
+- Characters are not links. The table is the only link.
+- Proposed, not approved: when a skit is finished, that character's chair is empty and the skit plays in the frame on the wall.
 
 ## Art
 - Characters are cut from Rafe's real frames. The ink versions are made from the same pixels. Never redraw, restyle or generate his characters.

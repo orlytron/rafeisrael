@@ -1,7 +1,18 @@
 ---
 import Page from '../layouts/Page.astro';
-import Lit from '../components/Lit.astro';
 import Chair from '../components/Chair.astro';
+import Art from '../components/Art.astro';
+// Everyone here is waiting on their movie. Every line is word for word from Rafe's own texts.
+const says = {
+  salt: ['One sec.', 'Not yet.', 'Gimme a sec.'],
+  pepper: ['Soon?', '…I’ll wait…', 'Just wait.'],
+  blue: ['Gimme like 10.', 'Gimme like 15.', 'Can’t wait for 15 from now.'],
+  orange: ['I’ll be there in an amount of time.', 'I guess later is subjective after all.', 'Gimme a lil bit.'],
+  birds: ['There soon.', 'I’ll be there in 20.', 'We’ll talk abt it later.'],
+  remy: ['Should be there at some point.', 'One sec also famously kinda can be whatever.', 'Later.'],
+  couch: ['Uh I’ll check it out in a bit.', 'One sec gives you at the very least a minute and at maximum a few hours.', 'Fs one sec.'],
+};
+const say = (k) => JSON.stringify(says[k]);
 ---
 <Page title="Rafe Israel" description="Rafe Israel will be with you shortly.">
   <main class="room" data-room>
@@ -14,12 +25,22 @@ import Chair from '../components/Chair.astro';
       <path d="M82 82L58 54M82 82l42-20" stroke="#17302c" stroke-width="7" stroke-linecap="round"/>
       <path class="second" d="M82 82l-8 52" stroke="#d2491c" stroke-width="3"/>
     </svg>
-    <div class="who picture"><Lit art="tv" w={818} h={420} /></div>
-    <div class="who window"><Lit art="remy" w={265} h={405} /><b></b></div>
+    <button class="who picture under" data-say={say('couch')} aria-label="Two men on a couch"><Art art="tv" w={818} h={420} /></button>
+    <button class="who window under" data-say={say('remy')} aria-label="Remy, in the office window">
+      <svg viewBox="0 0 300 268" aria-hidden="true">
+        <path d="M0 0h300v268H0z" fill="#e8dcb8"/>
+        <path d="M170 34h104v234H170z" fill="#8a5a34"/><path d="M182 48h80v104h-80z" fill="#ffe98a"/><path d="M182 172h80v96h-80z" fill="#7a4d2a"/>
+        <circle cx="183" cy="162" r="5" fill="#e2b93c"/>
+        <text x="222" y="107" text-anchor="middle" font-size="25" font-weight="600" fill="#17302c" font-family="'Hanken Grotesk Variable', Arial, sans-serif">Rafe</text>
+      </svg>
+      <Art art="remy" w={265} h={405} />
+      <svg viewBox="0 0 300 268" aria-hidden="true"><path d="M158 0h142v268H158z" fill="#dff2ee" fill-opacity=".28"/><path d="M196 0h34L176 268h-18v-78zM256 0h14l-56 268h-14z" fill="#fff" fill-opacity=".22"/><path d="M154 0h9v268h-9z" fill="#f1f4ea"/><path d="M170 128h5v34h-5z" fill="#8fb5a7"/></svg>
+      <b></b>
+    </button>
 
     <div class="row">
-      <div class="who seat salt" data-pair="sp"><Chair /><Lit art="salt" w={207} h={438} /></div>
-      <div class="who seat salt" data-pair="sp"><Chair /><Lit art="pepper" w={205} h={431} /></div>
+      <button class="who seat salt" data-say={say('salt')} aria-label="Salt"><Chair /><Art art="salt" w={207} h={438} /></button>
+      <button class="who seat salt" data-say={say('pepper')} aria-label="Pepper"><Chair /><Art art="pepper" w={205} h={431} /></button>
       <a class="who table" href="/reading/">
         <svg viewBox="0 0 300 305" aria-hidden="true">
           <path d="M34 200L22 300h13l18-100zM266 200l12 100h-13l-18-100z" fill="#4c2f17"/>
@@ -30,10 +51,11 @@ import Chair from '../components/Chair.astro';
         </svg>
         <span class="label">Reading material<small>(while you wait)</small></span>
       </a>
-      <div class="who seat man" data-pair="men"><Chair /><Lit art="man-blue" w={208} h={415} /></div>
-      <div class="who seat man" data-pair="men"><Chair /><Lit art="man-orange" w={241} h={443} /></div>
-      <div class="who seat birds"><Chair /><Lit art="bird-left" w={224} h={496} /><Lit art="bird-right" w={216} h={492} /></div>
+      <button class="who seat man" data-say={say('blue')} aria-label="A man with a square head"><Chair /><Art art="man-blue" w={208} h={415} /></button>
+      <button class="who seat man" data-say={say('orange')} aria-label="A man"><Chair /><Art art="man-orange" w={241} h={443} /></button>
+      <button class="who seat birds" data-say={say('birds')} aria-label="Two birds"><Chair /><Art art="bird-left" w={224} h={496} /><Art art="bird-right" w={216} h={492} /></button>
     </div>
+    <p class="bubble" role="status" hidden></p>
   </main>
 </Page>
 
@@ -45,42 +67,42 @@ import Chair from '../components/Chair.astro';
   .floor { inset: auto 0 0; height: var(--floor); background: #d8cfb8; }
   .dado { inset: auto 0 var(--floor); height: var(--dado); background: #6fa393;
     border-top: calc(var(--u) * 12) solid #f1f4ea; border-bottom: calc(var(--u) * 16) solid #2f5a4e; }
-  /* The lights go down on everyone except the one you are pointing at. */
-  .room::after { content: ''; position: absolute; inset: 0; background: #10231f; opacity: 0; pointer-events: none; transition: opacity .5s var(--ease); z-index: 1; }
-  .room.called::after { opacity: .5; }
-  header { left: calc(var(--u) * 72); top: calc(var(--u) * 64); z-index: 2; transition: color .5s var(--ease); }
-  .called header { color: #fff; }
+  header { left: calc(var(--u) * 72); top: calc(var(--u) * 64); }
   h1 { margin: 0; font-size: calc(var(--u) * 112); line-height: 1; font-weight: 600; letter-spacing: -.03em; white-space: nowrap; }
   header p { margin: calc(var(--u) * 14) 0 0 calc(var(--u) * 6); font-size: max(17px, calc(var(--u) * 34)); font-weight: 500; line-height: 1.2; white-space: nowrap; }
 
-  .who { display: block; }
-  .who :global(img) { width: 100%; height: auto; }
-  :global(.lit) { position: relative; display: block; }
-  :global(.lit .color) { position: absolute; inset: 0; clip-path: circle(0% at var(--x, 50%) var(--y, 50%)); transition: clip-path .75s var(--ease); }
-  .on :global(.color) { clip-path: circle(150% at var(--x, 50%) var(--y, 50%)); }
-  .on { z-index: 2; }
+  .who { display: block; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: default; }
+  .who:focus-visible { outline: 4px solid #1a35ff; outline-offset: 4px; }
+  .who :global(img) { display: block; width: 100%; height: auto; }
+
+  .bubble { z-index: 5; left: 0; top: 0; margin: 0; width: max-content; max-width: max(170px, calc(var(--u) * 270)); padding: .55em .8em .6em; border-radius: 1em; background: #fff; color: #17302c; font-size: max(17px, calc(var(--u) * 25)); font-weight: 600; line-height: 1.15; letter-spacing: -.01em; text-wrap: balance; pointer-events: none; transform-origin: var(--tail) 100%; animation: say .22s var(--ease); }
+  .bubble[hidden] { display: none; }
+  .bubble::after { content: ''; position: absolute; left: var(--tail); top: 100%; margin: -1px 0 0 -9px; border: solid transparent; border-width: 15px 14px 0 4px; border-top-color: #fff; }
+  .bubble.below { transform-origin: var(--tail) 0; }
+  .bubble.below::after { top: auto; bottom: 100%; margin: 0 0 -1px -9px; border-width: 0 14px 15px 4px; border-bottom-color: #fff; }
+  @keyframes say { from { opacity: 0; transform: scale(.85); } }
 
   .clock { left: calc(var(--u) * 622); top: calc(var(--u) * 82); width: calc(var(--u) * 124); }
   .second { transform-origin: 82px 82px; animation: stuck 2s step-end infinite; }
   @keyframes stuck { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(6deg); } }
 
-  .picture { right: calc(var(--u) * 356); top: calc(var(--u) * 82); width: calc(var(--u) * 312); border: calc(var(--u) * 9) solid #8a5a34; outline: calc(var(--u) * 3) solid #67411f; padding: calc(var(--u) * 14); background: #f7faf6; }
-  .window { right: calc(var(--u) * 72); top: calc(var(--u) * 54); width: calc(var(--u) * 236); height: calc(var(--u) * 268); background: #8fb5a7; border: calc(var(--u) * 8) solid #f1f4ea; border-bottom: 0; }
-  .window :global(.lit) { position: absolute; bottom: 0; left: 14%; width: 68%; }
+  .picture { right: calc(var(--u) * 398); top: calc(var(--u) * 82); width: calc(var(--u) * 276); border: calc(var(--u) * 9) solid #8a5a34; outline: calc(var(--u) * 3) solid #67411f; padding: calc(var(--u) * 14); background: #f7faf6; }
+  .window { right: calc(var(--u) * 64); top: calc(var(--u) * 54); width: calc(var(--u) * 300); height: calc(var(--u) * 268); border: calc(var(--u) * 8) solid #f1f4ea; border-bottom: 0; }
+  .window svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .window :global(img) { position: absolute; bottom: 0; left: 1%; width: 53%; }
   .window b { position: absolute; left: calc(var(--u) * -20); right: calc(var(--u) * -20); bottom: calc(var(--u) * -14); height: calc(var(--u) * 18); background: #f1f4ea; border-bottom: calc(var(--u) * 5) solid #8fb5a7; }
 
   .row { left: calc(50% - var(--u) * 660); width: calc(var(--u) * 1320); bottom: calc(var(--u) * 54); display: flex; justify-content: space-between; }
   .seat { --c: calc(var(--u) * 186); position: relative; width: var(--c); height: calc(var(--c) * 1.64); flex: none; }
   .seat :global(svg) { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
   .seat::before { content: ''; position: absolute; left: -4%; right: -4%; bottom: -1%; height: 4%; background: #b8ad92; }
-  .seat :global(.c1) { fill: #e8622c; transition: fill .5s; } .seat :global(.c2) { fill: #b9431a; } .seat :global(.c3) { fill: #f47a42; }
-  .seat.on :global(.c1) { fill: #ff7338; }
-  .seat :global(.lit) { position: absolute; }
-  .salt :global(.lit) { left: 33.5%; width: 31%; bottom: 44.5%; }
-  .man :global(.lit) { left: 0; width: 100%; bottom: -1%; }
-  .man:nth-child(4) :global(.lit) { left: 5%; width: 91%; }
-  .birds :global(.lit) { left: 16%; width: 30%; bottom: 87%; }
-  .birds :global(.lit + .lit) { left: 53%; width: 29%; }
+  .seat :global(.c1) { fill: #e8622c; } .seat :global(.c2) { fill: #b9431a; } .seat :global(.c3) { fill: #f47a42; }
+  .seat :global(img) { position: absolute; }
+  .salt :global(img) { left: 39%; width: 21%; bottom: 44.5%; }
+  .man :global(img) { left: 0; width: 100%; bottom: -1%; }
+  .man:nth-child(4) :global(img) { left: 5%; width: 91%; }
+  .birds :global(img) { left: 16%; width: 30%; bottom: 87%; }
+  .birds :global(img + img) { left: 53%; width: 29%; }
   .table { position: relative; width: calc(var(--u) * 300); height: calc(var(--u) * 305); text-decoration: none; --t: calc(var(--u) * 300); align-self: flex-end; }
   .table svg { position: absolute; inset: 0; width: 100%; height: 100%; }
   .table::before { content: ''; position: absolute; left: 2%; right: 2%; bottom: -1%; height: 4%; background: #b8ad92; }
@@ -95,44 +117,49 @@ import Chair from '../components/Chair.astro';
     h1 { font-size: calc(var(--u) * 62); }
     header p { margin: calc(var(--u) * 6) 0 0 calc(var(--u) * 3); font-size: calc(var(--u) * 21); }
     .clock { display: none; }
-    .picture { right: auto; left: calc(var(--u) * 20); top: auto; bottom: calc(var(--u) * 500); width: calc(var(--u) * 206); border-width: calc(var(--u) * 6); outline-width: calc(var(--u) * 2); padding: calc(var(--u) * 8); }
-    .window { right: calc(var(--u) * 24); top: auto; bottom: calc(var(--u) * 506); width: calc(var(--u) * 116); height: calc(var(--u) * 128); border-width: calc(var(--u) * 5); border-bottom: 0; }
+    .bubble { font-size: 17px; max-width: 200px; }
+    .picture { right: auto; left: calc(var(--u) * 20); top: auto; bottom: calc(var(--u) * 500); width: calc(var(--u) * 190); border-width: calc(var(--u) * 6); outline-width: calc(var(--u) * 2); padding: calc(var(--u) * 8); }
+    .window { right: calc(var(--u) * 24); top: auto; bottom: calc(var(--u) * 506); width: calc(var(--u) * 134); height: calc(var(--u) * 126); border-width: calc(var(--u) * 5); border-bottom: 0; }
     .row { left: calc(50% - var(--u) * 175); width: calc(var(--u) * 350); bottom: calc(var(--u) * 26); display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; justify-items: center; align-items: end; row-gap: calc(var(--u) * 58); }
     .seat { --c: calc(var(--u) * 100); }
     .birds { order: 1; } .man { order: 2; }
     .table { order: 3; --t: calc(var(--u) * 140); width: var(--t); height: calc(var(--t) * 1.017); }
   }
-  @media (hover: none) { :global(.lit .color) { clip-path: none; } .room.called::after { opacity: 0; } .called header { color: inherit; } }
-  @media (prefers-reduced-motion: reduce) { .second { animation: none; } :global(.lit .color), .room::after, header { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .second, .bubble { animation: none; } }
 </style>
 
 <script>
-  // Point at someone and the light comes up on them. The table is the only thing to click.
+  // Point at someone (or tap them) and they tell you to wait. The table is the only link.
   const room = document.querySelector<HTMLElement>('[data-room]')!;
-  const all = [...room.querySelectorAll<HTMLElement>('.who')];
-  let timer = 0;
+  const bubble = room.querySelector<HTMLElement>('.bubble')!;
+  const next = new Map<HTMLElement, number>();
+  let who: HTMLElement | null = null;
 
-  const light = (who: HTMLElement, x: number, y: number) => {
-    clearTimeout(timer);
-    const group = who.dataset.pair ? all.filter((s) => s.dataset.pair === who.dataset.pair) : [who];
-    all.forEach((s) => s.classList.toggle('on', group.includes(s)));
-    group.forEach((s) => s.querySelectorAll<HTMLElement>('.lit').forEach((l) => {
-      const r = l.getBoundingClientRect();
-      const at = (v: number) => `${Math.min(100, Math.max(0, v * 100))}%`;
-      l.style.setProperty('--x', at((x - r.left) / r.width));
-      l.style.setProperty('--y', at((y - r.top) / r.height));
-    }));
-    room.classList.add('called');
+  const speak = (el: HTMLElement) => {
+    who = el;
+    const lines: string[] = JSON.parse(el.dataset.say!);
+    const n = next.get(el) ?? 0;
+    next.set(el, (n + 1) % lines.length);
+    bubble.hidden = true; bubble.textContent = lines[n]; void bubble.offsetWidth; bubble.hidden = false;
+
+    const below = el.classList.contains('under');
+    const imgs = [...el.querySelectorAll('img')].map((i) => i.getBoundingClientRect());
+    const face = imgs[n % imgs.length], box = el.getBoundingClientRect(), r = room.getBoundingClientRect();
+    const x = face.left + face.width / 2 - r.left, w = bubble.offsetWidth, h = bubble.offsetHeight, edge = 12;
+    const left = Math.min(r.width - w - edge, Math.max(edge, x - w * .4));
+    bubble.classList.toggle('below', below);
+    bubble.style.left = `${left}px`;
+    bubble.style.top = `${below ? box.bottom - r.top + 30 : face.top - r.top - h - 18}px`;
+    bubble.style.setProperty('--tail', `${Math.min(w - 28, Math.max(22, x - left))}px`);
   };
-  const rest = () => {
-    clearTimeout(timer);
-    timer = window.setTimeout(() => {
-      all.forEach((s) => s.classList.remove('on'));
-      room.classList.remove('called');
-    }, 120);
-  };
-  all.forEach((s) => {
-    s.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') light(s, e.clientX, e.clientY); });
-    s.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') rest(); });
+  const hush = () => { who = null; bubble.hidden = true; };
+
+  room.querySelectorAll<HTMLElement>('[data-say]').forEach((el) => {
+    el.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') speak(el); });
+    el.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') hush(); });
+    el.addEventListener('click', () => speak(el));
+    el.addEventListener('blur', () => { if (who === el) hush(); });
   });
+  room.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('[data-say]')) hush(); });
+  addEventListener('resize', hush);
 </script>
