@@ -74,6 +74,7 @@ Every character is from a skit of Rafe's that isn't out yet. They are waiting fo
 - Point at someone (tap on a phone) and a speech bubble says some version of "wait". It changes each time.
 - **Every line is word for word from Rafe's texts.** Nothing written by us.
 - Remy works the office window. Behind him is Rafe's door with the light on. Rafe himself is never shown.
+- **The letter board.** "Rafe's Recs" and "In the meantime". Five movies he has told somebody to see, chosen by Orly: The Piano Teacher, Hunt for the Wilderpeople, Puss in Boots 2, Hard Boiled, No Other Choice. Point at one and his own words come up, word for word. It is not called a top five, because he never made one. Rejected: movies on a shelf, they looked like books.
 - Characters are not links. The table is the only link.
 - Proposed, not approved: when a skit is finished, that character's chair is empty and the skit plays on the TV.
 

@@ -13,12 +13,22 @@ const says = {
   table: ['While you wait.'],
   couch: ['Uh I’ll check it out in a bit.', 'One sec gives you at the very least a minute and at maximum a few hours.', 'Fs one sec.'],
 };
+// Five movies he has told somebody to see, chosen by Orly. The bubbles are word for word from his texts.
+const films = [
+  { title: 'The Piano Teacher', says: ['a movie I’ve specifically recommended to ppl', 'most of my friends see one glimpse of it and they’re like na I’m good', 'only one person watched and was like bro wtf'] },
+  { title: 'Hunt for the Wilderpeople', says: ['You should watch hunt for the wilderpeople'] },
+  { title: 'Puss in Boots 2', says: ['You should watch puss in boots'] },
+  { title: 'Hard Boiled', says: ['that movie is the tits'] },
+  { title: 'No Other Choice', says: ['No other choice zero Oscar noms', 'This is why the Oscar’s don’t mean shit'] },
+];
 const say = (k) => JSON.stringify(says[k]);
 ---
 <Page title="Rafe Israel" description="Rafe Israel will be with you shortly.">
   <main class="room" data-room>
     <div class="dado"></div><div class="floor"></div>
     <header><h1>Rafe Israel</h1><p>will be with you shortly.</p></header>
+
+    <div class="films"><p>Rafe’s Recs <small>In the meantime</small></p><div>{films.map((f) => <button class="who case under" data-say={JSON.stringify(f.says)}>{f.title}</button>)}</div></div>
 
     <svg class="clock" viewBox="0 0 170 170" role="img" aria-label="A wall clock">
       <circle cx="88" cy="90" r="78" fill="#8fb5a7"/><circle cx="82" cy="82" r="78" fill="#17302c"/><circle cx="82" cy="82" r="68" fill="#fff"/>
@@ -91,6 +101,12 @@ const say = (k) => JSON.stringify(says[k]);
   .second { transform-origin: 82px 82px; animation: stuck 2s step-end infinite; }
   @keyframes stuck { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(6deg); } }
 
+  /* The letter board. */
+  .films { left: calc(var(--u) * 78); top: calc(var(--u) * 256); width: calc(var(--u) * 470); padding: calc(var(--u) * 11) calc(var(--u) * 20) calc(var(--u) * 12); border: calc(var(--u) * 7) solid #dfe6e0; background: repeating-linear-gradient(#17302c 0 calc(var(--u) * 5.2), #10231f calc(var(--u) * 5.2) calc(var(--u) * 6.2)); box-shadow: calc(var(--u) * 7) calc(var(--u) * 8) 0 #8fb5a7; color: #fff; font-weight: 600; text-transform: uppercase; }
+  .films p { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 calc(var(--u) * 5); font-size: calc(var(--u) * 27); line-height: 1.1; letter-spacing: .02em; color: #e2e64f; }
+  .films small { font-size: .66em; letter-spacing: .07em; }
+  .case { font-size: calc(var(--u) * 19); line-height: calc(var(--u) * 23.5); letter-spacing: .07em; text-transform: uppercase; text-align: left; }
+  .case:hover, .case:focus-visible { color: #e2e64f; }
   .tv { right: calc(var(--u) * 398); top: calc(var(--u) * 78); width: calc(var(--u) * 276); padding: calc(var(--u) * 10) calc(var(--u) * 10) calc(var(--u) * 18); border-radius: calc(var(--u) * 9); background: #14201e; box-shadow: calc(var(--u) * 7) calc(var(--u) * 8) 0 #8fb5a7; }
   .tv::after { content: ''; position: absolute; right: 5%; bottom: calc(var(--u) * 6); width: calc(var(--u) * 6); height: calc(var(--u) * 6); border-radius: 50%; background: #ff5a36; }
   .screen { position: relative; display: block; overflow: hidden; }
@@ -124,25 +140,29 @@ const say = (k) => JSON.stringify(says[k]);
 
   /* Phones: two rows of chairs. No hover there, so everyone is lit. */
   @media (max-aspect-ratio: 1/1) {
-    .room { --u: min(100vw / 390, 100svh / 760); --floor: calc(var(--u) * 330); --dado: calc(var(--u) * 116); }
+    /* A short phone scrolls a little. The table sits in the first row so it is always in view. */
+    .room { --u: min(100vw / 390, 100svh / 640); height: max(100svh, calc(var(--u) * 852)); --floor: calc(var(--u) * 330); --dado: calc(var(--u) * 116); }
     .dado { border-top-width: calc(var(--u) * 6); border-bottom-width: calc(var(--u) * 8); }
     header { left: calc(var(--u) * 20); top: calc(var(--u) * 20); }
     h1 { font-size: calc(var(--u) * 62); }
     header p { margin: calc(var(--u) * 6) 0 0 calc(var(--u) * 3); font-size: calc(var(--u) * 21); }
     .clock { display: none; }
     .bubble { font-size: 17px; max-width: 200px; }
-    .tv { right: auto; left: calc(var(--u) * 20); top: auto; bottom: calc(var(--u) * 508); width: calc(var(--u) * 194); padding: calc(var(--u) * 7) calc(var(--u) * 7) calc(var(--u) * 13); border-radius: calc(var(--u) * 6); box-shadow: calc(var(--u) * 4) calc(var(--u) * 5) 0 #8fb5a7; }
+    .films { left: calc(var(--u) * 20); top: calc(var(--u) * 118); width: calc(var(--u) * 350); padding: calc(var(--u) * 7) calc(var(--u) * 14); border-width: calc(var(--u) * 5); box-shadow: calc(var(--u) * 4) calc(var(--u) * 5) 0 #8fb5a7; }
+    .films p { margin-bottom: calc(var(--u) * 2); font-size: calc(var(--u) * 17); }
+    .case { font-size: calc(var(--u) * 13); line-height: calc(var(--u) * 18); }
+    .tv { right: auto; left: calc(var(--u) * 20); top: auto; bottom: calc(var(--u) * 468); width: calc(var(--u) * 194); padding: calc(var(--u) * 7) calc(var(--u) * 7) calc(var(--u) * 13); border-radius: calc(var(--u) * 6); box-shadow: calc(var(--u) * 4) calc(var(--u) * 5) 0 #8fb5a7; }
     .tv::after { width: calc(var(--u) * 4); height: calc(var(--u) * 4); bottom: calc(var(--u) * 4.5); }
     .screen b { font-size: calc(var(--u) * 25); }
-    .window { right: calc(var(--u) * 24); top: auto; bottom: calc(var(--u) * 506); width: calc(var(--u) * 134); height: calc(var(--u) * 126); border-width: calc(var(--u) * 5); border-bottom: 0; }
+    .window { right: calc(var(--u) * 24); top: auto; bottom: calc(var(--u) * 466); width: calc(var(--u) * 134); height: calc(var(--u) * 112); border-width: calc(var(--u) * 5); border-bottom: 0; }
     .row { left: calc(50% - var(--u) * 175); width: calc(var(--u) * 350); bottom: calc(var(--u) * 26); display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; justify-items: center; align-items: end; row-gap: calc(var(--u) * 58); }
     .seat { --c: calc(var(--u) * 100); }
-    .birds { order: 1; } .man { order: 2; }
-    .table { order: 3; --t: calc(var(--u) * 140); width: var(--t); height: calc(var(--t) * 1.017); }
+    .man, .birds { order: 1; }
+    .table { order: 0; --t: calc(var(--u) * 140); width: var(--t); height: calc(var(--t) * 1.017); }
   }
   /* No pointer to open it with, so it is already open. */
   @media (hover: none) { .cover { transform: matrix(0.6187, -0.4095, -0.3107, 0.6663, 38.0994, 40.9215); } .leaf { transform: matrix(0.9012, -0.1553, -0.0805, 0.8734, 9.8776, 15.5220); } }
-  @media (prefers-reduced-motion: reduce) { .second, .bubble, .screen b { animation: none; } .cover, .leaf { transition: none; } }
+  @media (prefers-reduced-motion: reduce) { .second, .bubble, .screen b { animation: none; } .case { transition: none; } .cover, .leaf { transition: none; } }
 </style>
 
 <script>
@@ -160,13 +180,13 @@ const say = (k) => JSON.stringify(says[k]);
     bubble.hidden = true; bubble.textContent = lines[n]; void bubble.offsetWidth; bubble.hidden = false;
 
     const below = el.classList.contains('under');
-    const imgs = [...el.querySelectorAll('img, [data-face]')].map((i) => i.getBoundingClientRect());
-    const face = imgs[n % imgs.length], box = el.getBoundingClientRect(), r = room.getBoundingClientRect();
+    const imgs = [...(el.classList.contains('case') ? [el] : el.querySelectorAll('img, [data-face]'))].map((i) => i.getBoundingClientRect());
+    const face = imgs[n % imgs.length], box = (el.closest('.films') ?? el).getBoundingClientRect(), r = room.getBoundingClientRect();
     const x = face.left + face.width / 2 - r.left, w = bubble.offsetWidth, h = bubble.offsetHeight, edge = 12;
     const left = Math.min(r.width - w - edge, Math.max(edge, x - w * .4));
     bubble.classList.toggle('below', below);
     bubble.style.left = `${left}px`;
-    bubble.style.top = `${below ? box.bottom - r.top + 30 : face.top - r.top - h - 18}px`;
+    bubble.style.top = `${below ? box.bottom - r.top + (el.closest('.films') ? 18 : 30) : face.top - r.top - h - 18}px`;
     bubble.style.setProperty('--tail', `${Math.min(w - 28, Math.max(22, x - left))}px`);
   };
   const hush = () => { who = null; bubble.hidden = true; };
