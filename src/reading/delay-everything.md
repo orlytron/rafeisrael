@@ -3,11 +3,9 @@ title: "Delay Everything"
 line: "Build seemingly insurmountable hype with delays"
 source: "Rafe to Orly, 2026-12-08. Line is word for word."
 color: "#e23d94"
-image: delay-everything
-taped: gta.webp
-tapedAlt: "A phone photo of GTA 6 on a TV"
-tapedShape: "900 / 1002"
 result: "W"
+photo: gta.webp
+ratio: 0.898
 order: 1
 ---
 

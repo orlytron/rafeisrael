@@ -24,17 +24,15 @@ There is a table of reading material (while you wait). Reading is what the site 
 
 ## The magazine: style guide
 It is a punk zine. Writing first. The pictures change style from page to page; the type never does.
-- **Hover is the poster.** Rafe's line on top, one picture under it. Never the article.
-- **Orly approves every picture before it goes in.** Suggest first, with the reason. A subject that is a real thing gets a real picture of that thing.
-- **Click is the article.** The page turns, and something he texted gets taped over the poster.
+- **Left page.** Rafe's line on top in white strips, one photo taped under it on flat color. Same layout every time.
+- **Hover shows the left page. Click turns to the article.** The article is never shown on hover.
+- **One photo per article.** Found or real, never generated: things Rafe texted, then real photos of the thing, then his drawings. Orly approves each one first. No photo yet means an empty print.
 - **Length.** One page, about 200 words. If a screen is too short, a "More" arrow shows.
-- **Pictures are found, not generated.** First choice: things Rafe texted Orly. Then his own drawings. No image generation.
-- **Mix the treatments.** Photocopy (black dots on one paper color, `tools/xerox.py`), full color, a photo taped in, a GIF taped in. Neighbors in the contents should not match.
-- **Tape is for something real he sent.** One taped thing per article, slightly crooked. No fake scribbles or ransom-note type.
-- **Line.** On white pasted strips, exactly as he texted it.
 - **Type.** Hanken Grotesk only.
-- **W or L.** Every article gets one, big, in the margin of the contents page. A W is a flex. An L is a lesson. It never appears in the article as a score.
-- **Ending.** In first person, Rafe talking. A W ends on the flex. An L ends on what he learned. No third-person verdicts.
+- **W or L.** Every article gets one, small and light, in the margin of the contents. A W is a flex. An L is a lesson.
+- **The record.** Top right of the contents. The full record at rest, and the score as of an article when you point at it.
+- **Past 15 articles,** the contents turns to a second page and the record carries over. It does not scroll.
+- **Ending.** In first person. A W ends on the flex. An L ends on what he learned. No verdicts.
 
 ## Before launch
 `public/found/` holds other people's work (a game screenshot, two GIFs). Fine behind the password. Clear or swap each one before the site is public.

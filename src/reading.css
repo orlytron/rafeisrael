@@ -10,17 +10,20 @@
 .face { position: absolute; inset: 0; backface-visibility: hidden; overflow: hidden; background: #fdfdfb; } .face.back { transform: rotateY(180deg); }
 /* A poster: one photocopied picture on colored paper, his line pasted over it on strips. */
 .poster { position: relative; height: 100%; overflow: hidden; }
-/* Every poster reads the same way: his line on top, the picture under it. */
-.poster img { position: absolute; left: 0; top: 19%; width: 100%; height: 100%; object-fit: cover; }
-.poster.covered img { top: 0; }
-.poster q { quotes: none; position: absolute; z-index: 1; left: 6%; right: 8%; top: 5.5%; font-weight: 600; font-size: calc(var(--p) * .1); line-height: 1.24; letter-spacing: -.03em; }
+/* Every left page reads the same way: his line on top, one photo taped under it. */
+.poster { --room: .72; position: relative; height: 100%; overflow: hidden; }
+.poster q { quotes: none; position: absolute; z-index: 1; left: 6%; right: 8%; top: 5%; font-weight: 600; font-size: calc(var(--p) * .1); line-height: 1.24; letter-spacing: -.03em; }
 .poster.long q { font-size: calc(var(--p) * .074); }
 .poster q span { background: #fdfdfb; padding: .02em .22em .06em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
-.poster video.low { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; aspect-ratio: 1; }
-.poster img.photo { top: auto; left: auto; right: 0; bottom: 0; width: 120%; max-width: none; height: auto; -webkit-mask-image: linear-gradient(transparent, #000 22%); mask-image: linear-gradient(transparent, #000 22%); }
+.spot { position: absolute; inset: 27% 5% 5%; display: grid; place-items: center; }
+.print { position: relative; margin: 0; width: min(var(--p) * .84, var(--p) * var(--room) * var(--r)); padding: calc(var(--p) * .026) calc(var(--p) * .026) calc(var(--p) * .075); background: #fff; box-shadow: 3px 5px 0 rgb(0 0 0 / .26); }
+.print img, .print video, .print .empty { display: block; width: 100%; aspect-ratio: var(--r); object-fit: cover; background: #e9e7e0; }
+.print::before { content: ''; position: absolute; z-index: 1; top: calc(var(--p) * -.035); left: 34%; width: 32%; height: calc(var(--p) * .075); rotate: 3deg; background: rgb(236 222 160 / .88);
+  clip-path: polygon(0 0, 3% 14%, 0 28%, 3% 42%, 0 57%, 3% 71%, 0 86%, 2% 100%, 98% 100%, 100% 86%, 97% 71%, 100% 57%, 97% 42%, 100% 28%, 97% 14%, 100% 0); }
 @media (max-aspect-ratio: 1/1) {
   .table-top { overflow: visible; padding-bottom: 28px; }
   .spread { --h: auto; width: 100%; height: auto; --p: calc(100vw - 40px); margin-top: 12px; place-self: start stretch; perspective: none; }
   .page { position: relative; width: 100%; height: auto; } .page.left { border: 0; border-bottom: 1px solid rgb(0 0 0 / .18); }
   .leaf { display: none; }
+  .poster { --room: .56; }
 }

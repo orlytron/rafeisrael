@@ -2,6 +2,10 @@
 import Page from '../../layouts/Page.astro';
 import '../../reading.css';
 import { reading } from '../../data-reading.js';
+import Poster from '../../components/Poster.astro';
+// Running record: the score as of each article.
+let w = 0, l = 0;
+const list = reading.map((a) => { a.result === 'W' ? w++ : l++; return { ...a, record: `${w}–${l}` }; });
 ---
 <Page title="Reading material | Rafe Israel" description="Reading material by Rafe Israel." bg="#8a5a34">
   <main class="table-top">
@@ -9,11 +13,12 @@ import { reading } from '../../data-reading.js';
     <div class="spread" data-spread>
       <div class="page left"><div class="hold" data-left></div></div>
       <div class="page right contents">
-        <h1>Contents</h1>
-        <ol>{reading.map((a) => (
-          <li><a href={`/reading/${a.slug}/`} data-line={a.line} data-color={a.color} data-image={a.image}><b>{a.order}</b><span>{a.title}</span><i>{a.result}</i></a></li>
+        <header><h1>Contents</h1><p data-record aria-label={`Record: ${w} wins, ${l} losses`}>{w}–{l}</p></header>
+        <ol>{list.map((a) => (
+          <li><a href={`/reading/${a.slug}/`} data-item={a.slug} data-as-of={a.record}><b>{a.order}</b><span>{a.title}</span><i>{a.result}</i></a></li>
         ))}</ol>
       </div>
+      {list.map((a) => <template data-poster={a.slug}><Poster a={a} /></template>)}
       <div class="leaf open" data-cover aria-hidden="true">
         <div class="face cover"><strong>Reading material</strong><small>(while you wait)</small><img src="/art/read-chair.webp" alt="" width="824" height="702" /></div>
         <div class="face back inside"><img src="/art/read-chair.webp" alt="" width="824" height="702" /></div>
@@ -25,11 +30,13 @@ import { reading } from '../../data-reading.js';
 <style>
   .hold { height: 100%; background: #e6dfb0; transition: background .35s; }
   .contents { padding: calc(var(--p) * .07) calc(var(--p) * .075); display: flex; flex-direction: column; }
-  h1 { margin: 0 0 calc(var(--p) * .035); font-size: calc(var(--p) * .1); line-height: 1; letter-spacing: -.035em; font-weight: 600; }
+  header { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 calc(var(--p) * .035); }
+  h1, header p { margin: 0; font-size: calc(var(--p) * .1); line-height: 1; letter-spacing: -.035em; font-weight: 600; }
+  header p { font-weight: 400; font-variant-numeric: tabular-nums; letter-spacing: -.02em; }
   ol { list-style: none; margin: 0; padding: 0; flex: 1; display: flex; flex-direction: column; border-bottom: 1px solid #0d0d0d; }
   li { flex: 1; border-top: 1px solid #0d0d0d; display: flex; }
   li a { flex: 1; display: grid; grid-template-columns: 2em 1fr auto; align-items: center; text-decoration: none; font-weight: 600; font-size: calc(var(--p) * .037); line-height: 1.1; letter-spacing: -.01em; }
-  li b { font-weight: 500; font-variant-numeric: tabular-nums; } li i { font-style: normal; font-weight: 700; font-size: 1.45em; line-height: 1; min-width: 1.1em; text-align: center; }
+  li b { font-weight: 500; font-variant-numeric: tabular-nums; } li i { font-style: normal; font-weight: 400; min-width: 1.1em; text-align: center; }
   li a span { transition: translate .35s cubic-bezier(.22, 1, .36, 1); }
   li a:focus-visible span { translate: .5em 0; }
   @media (hover: hover) { li a:hover span { translate: .5em 0; } }
@@ -46,7 +53,7 @@ import { reading } from '../../data-reading.js';
   @keyframes open { from { transform: rotateY(0); } to { transform: rotateY(-180deg); } }
   .turn { transition: transform .7s cubic-bezier(.5, .05, .25, 1); } .turn.go { transform: rotateY(-180deg); }
   @media (max-aspect-ratio: 1/1) {
-    .page.left { display: none; } .contents { padding: 22px 20px 26px; } h1 { font-size: 44px; margin-bottom: 14px; }
+    .page.left { display: none; } .contents { padding: 22px 20px 26px; } h1, header p { font-size: 44px; } header { margin-bottom: 14px; }
     li a { font-size: 18px; min-height: 50px; padding: 8px 0; }
   }
   @media (prefers-reduced-motion: reduce) { .open, .page.left { animation: none; } li a span, .hold, .turn { transition: none; } }
@@ -58,25 +65,17 @@ import { reading } from '../../data-reading.js';
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const wide = () => matchMedia('(min-aspect-ratio: 1/1)').matches;
 
-  const pic = (n: string) => (n.endsWith('.photo') ? `/found/${n.replace('.photo', '.webp')}` : `/zine/${n}.webp`);
-  // The facing page is a poster: one picture, one line. The article is on the other side of the page.
+  // The facing page is ready-made in a template. The article is on the other side of the page.
   const facing = (a: HTMLElement) => {
-    const { line, color, image } = a.dataset;
-    const d = document.createElement('div');
-    d.className = `poster${image ? '' : ' bare'}${line!.length > 44 ? ' long' : ''}`;
-    d.style.background = color!;
-    if (image?.endsWith('.mp4')) {
-      const v = document.createElement('video');
-      Object.assign(v, { src: `/found/${image}`, muted: true, loop: true, playsInline: true, className: 'low' });
-      v.dataset.loop = ''; d.classList.add('top'); d.append(v); play(d);
-    } else if (image) { const i = new Image(); i.alt = ''; i.src = pic(image); if (image.endsWith('.photo')) i.className = 'photo'; d.append(i); }
-    const q = document.createElement('q'), s = document.createElement('span');
-    s.textContent = line!; q.append(s); d.append(q);
+    const d = document.querySelector<HTMLTemplateElement>(`[data-poster="${a.dataset.item}"]`)!.content.firstElementChild!.cloneNode(true) as HTMLElement;
+    play(d);
     return d;
   };
-  document.querySelectorAll<HTMLElement>('[data-image]').forEach((a) => { if (wide() && !a.dataset.image!.endsWith('.mp4')) new Image().src = pic(a.dataset.image!); });
-  const show = (a: HTMLElement) => { cover.classList.add('gone'); left.replaceChildren(facing(a)); };
-  document.querySelectorAll<HTMLAnchorElement>('[data-line]').forEach((a) => {
+  // At rest, the full record. On an article, the score as of that one.
+  const record = $('[data-record]'), total = record.textContent!;
+  $('ol').addEventListener('pointerleave', () => { record.textContent = total; });
+  const show = (a: HTMLElement) => { cover.classList.add('gone'); left.replaceChildren(facing(a)); record.textContent = a.dataset.asOf!; };
+  document.querySelectorAll<HTMLAnchorElement>('[data-item]').forEach((a) => {
     a.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') show(a); });
     a.addEventListener('focus', () => show(a));
     a.addEventListener('click', (e) => {
