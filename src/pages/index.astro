@@ -4,8 +4,10 @@ import Chair from '../components/Chair.astro';
 import Art from '../components/Art.astro';
 // Everyone here is waiting on their movie. Every line is word for word from Rafe's own texts.
 const says = {
-  salt: ['One sec.', 'Not yet.', 'Gimme a sec.'],
-  pepper: ['Soon?', '…I’ll wait…', 'Just wait.'],
+  // Salt and Pepper share a chair and take turns.
+  salt: ['One sec.', 'Soon?', 'Not yet.', '…I’ll wait…', 'Gimme a sec.', 'Just wait.'],
+  // The one exception: Orly wrote the goldfish's lines.
+  fish: ['Get me out of here.', 'Can somebody get me out of here?', 'I gotta get out of here.', 'Seriously. Get me out.', 'Is anyone gonna get me out of here?'],
   blue: ['Gimme like 10.', 'Gimme like 15.', 'Can’t wait for 15 from now.'],
   orange: ['I’ll be there in an amount of time.', 'I guess later is subjective after all.', 'Gimme a lil bit.'],
   birds: ['There soon.', 'I’ll be there in 20.', 'We’ll talk abt it later.'],
@@ -49,9 +51,11 @@ const say = (k) => JSON.stringify(says[k]);
       <b></b>
     </button>
 
+    <img class="car" src="/art/car-picture.webp" alt="A framed drawing of a car in front of mountains" width="620" height="424" />
+
     <div class="row">
-      <button class="who seat salt" data-say={say('salt')} aria-label="Salt"><Chair /><Art art="salt" w={207} h={438} /></button>
-      <button class="who seat salt" data-say={say('pepper')} aria-label="Pepper"><Chair /><Art art="pepper" w={205} h={431} /></button>
+      <button class="who seat salt" data-say={say('salt')} aria-label="Salt and Pepper"><Chair /><Art art="salt" w={207} h={438} /><Art art="pepper" w={205} h={431} /></button>
+      <button class="who seat fish" data-say={say('fish')} aria-label="A goldfish in a bowl"><Chair /><picture><source media="(prefers-reduced-motion: reduce)" srcset="/art/goldfish-still.webp" /><img src="/art/goldfish.webp" alt="" width="290" height="284" /></picture></button>
       <a class="who table" href="/reading/" data-say={say('table')}>
         <svg viewBox="0 0 300 305" aria-hidden="true">
           <path d="M34 200L22 300h13l18-100zM266 200l12 100h-13l-18-100z" fill="#4c2f17"/>
@@ -107,6 +111,7 @@ const say = (k) => JSON.stringify(says[k]);
   .films small { font-size: .66em; letter-spacing: .07em; }
   .case { font-size: calc(var(--u) * 19); line-height: calc(var(--u) * 23.5); letter-spacing: .07em; text-transform: uppercase; text-align: left; }
   .case:hover, .case:focus-visible { color: #e2e64f; }
+  .car { left: calc(var(--u) * 716); top: calc(var(--u) * 274); width: calc(var(--u) * 246); height: auto; filter: drop-shadow(calc(var(--u) * 6) calc(var(--u) * 7) 0 #8fb5a7); }
   .tv { right: calc(var(--u) * 398); top: calc(var(--u) * 78); width: calc(var(--u) * 276); padding: calc(var(--u) * 10) calc(var(--u) * 10) calc(var(--u) * 18); border-radius: calc(var(--u) * 9); background: #14201e; box-shadow: calc(var(--u) * 7) calc(var(--u) * 8) 0 #8fb5a7; }
   .tv::after { content: ''; position: absolute; right: 5%; bottom: calc(var(--u) * 6); width: calc(var(--u) * 6); height: calc(var(--u) * 6); border-radius: 50%; background: #ff5a36; }
   .screen { position: relative; display: block; overflow: hidden; }
@@ -123,7 +128,9 @@ const say = (k) => JSON.stringify(says[k]);
   .seat::before { content: ''; position: absolute; left: -4%; right: -4%; bottom: -1%; height: 4%; background: #b8ad92; }
   .seat :global(.c1) { fill: #e8622c; } .seat :global(.c2) { fill: #b9431a; } .seat :global(.c3) { fill: #f47a42; }
   .seat :global(img) { position: absolute; }
-  .salt :global(img) { left: 39%; width: 21%; bottom: 44.5%; }
+  .salt :global(img) { left: 24%; width: 21%; bottom: 44.5%; }
+  .salt :global(img + img) { left: 54%; }
+  .fish img { left: 14%; width: 70%; bottom: 43.4%; }
   .man :global(img) { left: 0; width: 100%; bottom: -1%; }
   .man:nth-child(4) :global(img) { left: 5%; width: 91%; }
   .birds :global(img) { left: 16%; width: 30%; bottom: 87%; }
@@ -146,7 +153,7 @@ const say = (k) => JSON.stringify(says[k]);
     header { left: calc(var(--u) * 20); top: calc(var(--u) * 20); }
     h1 { font-size: calc(var(--u) * 62); }
     header p { margin: calc(var(--u) * 6) 0 0 calc(var(--u) * 3); font-size: calc(var(--u) * 21); }
-    .clock { display: none; }
+    .clock, .car { display: none; }
     .bubble { font-size: 17px; max-width: 200px; }
     .films { left: calc(var(--u) * 20); top: calc(var(--u) * 118); width: calc(var(--u) * 350); padding: calc(var(--u) * 7) calc(var(--u) * 14); border-width: calc(var(--u) * 5); box-shadow: calc(var(--u) * 4) calc(var(--u) * 5) 0 #8fb5a7; }
     .films p { margin-bottom: calc(var(--u) * 2); font-size: calc(var(--u) * 17); }

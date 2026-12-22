@@ -72,7 +72,9 @@ Each file in `src/reading/` is one article. `line` is word for word from his tex
 Every character is from a skit of Rafe's that isn't out yet. They are waiting for him to finish it. That is what the whole room is about.
 - Everyone is always in full color. No color effect, no dimming.
 - Point at someone (tap on a phone) and a speech bubble says some version of "wait". It changes each time.
-- **Every line is word for word from Rafe's texts.** Nothing written by us.
+- **Every line is word for word from Rafe's texts.** The one exception is the goldfish: he wants to get out, in lines Orly asked for.
+- **The car picture** hangs under the TV. It is one of Rafe's drawings, frame and all. It says nothing. No room for it on phones.
+- **The goldfish** is from "Goldfish Problems". His chair plays Rafe's own 12 drawn frames at Rafe's speed (6 a second). Nothing about the swim is ours. Salt and Pepper share a chair to make room.
 - Remy works the office window. Behind him is Rafe's door with the light on. Rafe himself is never shown.
 - **The letter board.** "Rafe's Recs" and "In the meantime". Five movies he has told somebody to see, chosen by Orly: The Piano Teacher, Hunt for the Wilderpeople, Puss in Boots 2, Hard Boiled, No Other Choice. Point at one and his own words come up, word for word. It is not called a top five, because he never made one. Rejected: movies on a shelf, they looked like books.
 - Characters are not links. The table is the only link.
