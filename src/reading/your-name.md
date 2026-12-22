@@ -8,3 +8,13 @@ photo: portrait.webp
 ratio: 1.203
 order: 4
 ---
+
+When someone says, "Hey, I love your name," the courteous thing is to say thank you. I get that. But thank you for what? You didn't name yourself.
+
+Flip it. Say you've got a weird name, and someone goes, "Your name's kinda weird." You'd say blame my parents, and everybody would accept that. Nobody's telling a guy named Blitzer to take some responsibility.
+
+So it has to work the other way too. Somebody loves your name, you should be like, "Yeah, my parents were turnt."
+
+I was a baby. I brought nothing to that meeting. They had one shot at it, with no idea who I was going to be, and they came back with Rafe.
+
+So thank you, but I just wear it. I'll let them know you said something.

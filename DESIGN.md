@@ -20,7 +20,8 @@ There is a table of reading material (while you wait). Reading is what the site 
 - A page for each character.
 
 ## Placeholder, not approved
-- The 15 article ideas and headlines in `src/reading/`.
+- Drafts of 12 articles, everything except Delay Everything, the fish hammer and One Sec. Rafe's own lines come from the texts; the jokes around them are ours.
+- The W and L split. Only One Sec is a loss he conceded himself.
 
 ## The magazine: style guide
 It is a punk zine. Writing first. The pictures change style from page to page; the type never does.
