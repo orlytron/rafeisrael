@@ -32,7 +32,7 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Length.** As long as it needs. Longer pieces scroll inside the page, and a "More" arrow shows until you reach the end.
 - **Type.** Hanken Grotesk only.
 - **W or L.** Every article gets one, small and light, in the margin of the contents. A W is a flex. An L is a lesson.
-- **The record.** Top right of the contents. One total across every issue, the same in every book, with no label (Orly rejected "Lifetime"). It never changes as you point at articles.
+- **The record.** Top right of the contents. One total across every issue, the same in every book, with no label (Orly rejected "Lifetime"). Small, about the size of the article titles. It never changes as you point at articles.
 - **Issues.** Each magazine on the table is an issue with its own cover and contents. Fifteen articles fill one. The newest is on top, and the others are linked at the top right. Issue 1 is full. Covers use Rafe's own frames.
 - **Being a top Google result is not permission.** Every borrowed picture still needs a license or a swap before launch.
 - **Plane stories** stay far apart in the running order.
