@@ -44,6 +44,7 @@ Each article is a small tale, closer to Chaucer than to an opinion column. Rafe 
 - **He plays against the world, himself or the situation.** Not against Orly. Orly appears in two at most: One Sec and It's Just France, and he wins both.
 - **Fill it with types.** The man at the fire, the guy in the vest, the scarf, Denise. One telling detail each. Never real friends or family.
 - **End the tale on the turn.** Then the W or L says what it cost or won, and it can be ironic.
+- **A W doesn't have to be a victory.** Sometimes it just means he appreciates life more. Say it with a small, plain detail (some bread, the long way home), never a moral. Keep it to a few articles so it still lands.
 - Off the hip. Short sentences. A touch of Gen Z, never overt. He is amused, never angry.
 
 ## Adding an article

@@ -4,7 +4,7 @@ line: "Fruit salad is an objective classic tho… right?"
 source: "Rafe to Orly, 2022-10-12. Line is word for word."
 color: "#f2a33c"
 result: "W"
-verdict: "The guy who said turn it off did the whole banana section."
+verdict: "The guy who said turn it off did the whole banana section. We took the long way home."
 order: 15
 ---
 

@@ -3,10 +3,10 @@ title: "Ask Five Strangers"
 line: "Taking it to the public."
 source: "Rafe to Orly, 2023-11-21. Line is word for word."
 color: "#e23d94"
-result: "L"
+result: "W"
 photo: haircut.webp
 ratio: 0.822
-verdict: "Five strangers and no answer. One of them still texts me. He got the haircut."
+verdict: "I never found out about my hair. But there’s a guy out there with a fresh cut, and we talk now."
 order: 13
 ---
 
