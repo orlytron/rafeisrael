@@ -4,6 +4,7 @@ line: "it will pay dividends and add value"
 source: "Rafe to Orly, 2024-02-01. Line is word for word."
 color: "#b9fdcd"
 result: "W"
+verdict: "My brother’s rule lost to my brother’s own question, and I kept it clean the whole time."
 order: 9
 ---
 

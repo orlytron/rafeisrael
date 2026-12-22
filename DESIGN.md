@@ -28,12 +28,12 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Left page.** Rafe's line on top in white strips, one photo taped under it on flat color. Same layout every time.
 - **Hover shows the left page. Click turns to the article.** The article is never shown on hover.
 - **One photo per article.** Found or real, never generated: things Rafe texted, then real photos of the thing, then his drawings. Orly approves each one first. No photo yet means an empty print.
-- **Length.** One page, about 200 words. If a screen is too short, a "More" arrow shows.
+- **Length.** As long as it needs. Longer pieces scroll inside the page, and a "More" arrow shows until you reach the end.
 - **Type.** Hanken Grotesk only.
 - **W or L.** Every article gets one, small and light, in the margin of the contents. A W is a flex. An L is a lesson.
 - **The record.** Top right of the contents. Always the full record. It never changes as you point at articles.
 - **Past 15 articles,** the contents turns to a second page and the record carries over. It does not scroll.
-- **Ending.** In first person. A W ends on the flex. An L ends on what he learned. No verdicts.
+- **Ending.** Every article ends on its W or L with one plain reason, in first person (`verdict` in the file). Nothing comes after it. A W says how he won, an L says what he learned. The site will not build if one is missing. The fiction line sits on the left page.
 
 ## Before launch
 `public/found/` holds other people's work (a game screenshot, two GIFs). Fine behind the password. Clear or swap each one before the site is public.

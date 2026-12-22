@@ -6,6 +6,7 @@ color: "#e23d94"
 result: "W"
 photo: gta.webp
 ratio: 0.898
+verdict: "GTA 6 was late twice and I was playing it on day one. I don’t even remember being mad."
 order: 1
 ---
 

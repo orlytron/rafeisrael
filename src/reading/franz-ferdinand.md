@@ -4,6 +4,7 @@ line: "That’s one of my things"
 source: "Rafe to Orly, 2025-11-26. Line is word for word."
 color: "#e23d94"
 result: "W"
+verdict: "I used it on LaMelo Ball, and my brother changed the subject."
 order: 8
 ---
 

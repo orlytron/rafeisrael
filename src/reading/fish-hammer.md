@@ -6,6 +6,7 @@ color: "#6caae4"
 result: "W"
 photo: fish-hammer.webp
 ratio: 1.399
+verdict: "My brother went from “you’re kidding” to telling me how to save up for it in under an hour."
 order: 2
 ---
 

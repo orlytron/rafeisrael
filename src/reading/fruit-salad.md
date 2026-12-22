@@ -4,6 +4,7 @@ line: "Fruit salad is an objective classic tho… right?"
 source: "Rafe to Orly, 2022-10-12. Line is word for word."
 color: "#f2a33c"
 result: "W"
+verdict: "I got an “I guess” out of a guy who’s not a Wiggles guy. That counts."
 order: 15
 ---
 
@@ -18,5 +19,3 @@ And everybody my age knows it, and nobody remembers learning it. It was just in 
 I also brought him a drill remix of it. He said he was initially not a fan. Initially. So the door's open.
 
 I asked him again. Objective classic, right? He said, "I guess."
-
-I'm counting that.

@@ -4,6 +4,7 @@ line: "I would never"
 source: "Rafe to Orly, 2023-12-21. Line is word for word."
 color: "#e2e64f"
 result: "W"
+verdict: "I showed up with something I actually picked out, and no soap changed hands."
 order: 11
 ---
 

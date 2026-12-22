@@ -6,6 +6,7 @@ color: "#ec645e"
 result: "L"
 photo: couch.webp
 ratio: 1.705
+verdict: "I went in judging the people who laughed, and I was one of them."
 order: 10
 ---
 
@@ -19,4 +20,4 @@ My brother said you're allowed to laugh in movies. That's a guy who's never been
 
 Then I did the math. Everybody in there who laughed heard somebody else laugh and thought, oh no, that guy. And for at least one of them, that guy was me.
 
-So I'll take the L. I'm one of the wrong people. We should probably all get dinner.
+We should probably all get dinner.

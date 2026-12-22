@@ -6,6 +6,7 @@ color: "#e2e64f"
 result: "L"
 photo: someday.mp4
 ratio: 1.818
+verdict: "My brother got me on “a” versus “one.” From now on, if I mean later, I’m saying later."
 order: 5
 ---
 
@@ -22,5 +23,3 @@ Then he called a penalty on me for an unprotected double one sec. I said two Ls 
 He wanted to discuss it later. I said in a sec.
 
 So I'll take the L, but it's one where the fans get to hang on to some instant replays and conspiracies.
-
-One sec does not mean a few hours. From now on, if I mean later, I'm saying later.

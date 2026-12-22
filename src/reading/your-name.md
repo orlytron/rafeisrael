@@ -6,6 +6,7 @@ color: "#f2a33c"
 result: "W"
 photo: portrait.webp
 ratio: 1.203
+verdict: "My parents get the credit, and I still get to keep the name."
 order: 4
 ---
 

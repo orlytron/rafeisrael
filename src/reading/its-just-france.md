@@ -4,6 +4,7 @@ line: "All I have is feng shui and I don’t love it"
 source: "Rafe to Orly, 2025-12-15. Line is word for word."
 color: "#6caae4"
 result: "L"
+verdict: "My brother broke it with mi casa es su casa. You can’t say it’s just France when Spanish is right there."
 order: 13
 ---
 

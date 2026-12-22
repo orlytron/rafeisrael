@@ -6,6 +6,7 @@ color: "#4ba774"
 result: "L"
 photo: haircut.webp
 ratio: 0.822
+verdict: "I asked five people and still didn’t have an answer. I should’ve just gotten the haircut."
 order: 12
 ---
 
