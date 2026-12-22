@@ -33,7 +33,8 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Tape is for something real he sent.** One taped thing per article, slightly crooked. No fake scribbles or ransom-note type.
 - **Line.** On white pasted strips, exactly as he texted it.
 - **Type.** Hanken Grotesk only.
-- **Ending.** A ruling in plain words: who won, then what was decided. "Ruling: Orly wins. One sec does not mean a few hours." Never just a W or an L.
+- **W or L.** Every article gets one, big, in the margin of the contents page. A W is a flex. An L is a lesson. It never appears in the article as a score.
+- **Ending.** In first person, Rafe talking. A W ends on the flex. An L ends on what he learned. No third-person verdicts.
 
 ## Before launch
 `public/found/` holds other people's work (a game screenshot, two GIFs). Fine behind the password. Clear or swap each one before the site is public.

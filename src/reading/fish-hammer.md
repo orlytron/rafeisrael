@@ -4,7 +4,7 @@ line: "I don’t even use hammers"
 source: "Rafe to Orly, 2025-10-03. Line is word for word."
 color: "#3a3937"
 image: fish-hammer.photo
-result: "Rafe won"
+result: "W"
 order: 2
 ---
 
@@ -21,5 +21,3 @@ I could have it on my hip every day. If Rick Rubin saw me with that hammer on my
 My brother says I could get one made for half the price. Sure, and then there'd be three.
 
 He also says to put a jar on the fridge, fill it with cash, and break it with my old hammer, and that's the last time I ever use a basic hammer. That's a great plan. I don't have an old hammer.
-
-**Ruling: Rafe wins.** He can buy the hammer. He is not allowed to build anything with it.

@@ -7,8 +7,8 @@ image: one-sec
 taped: someday.mp4
 tapedAlt: "A man dressed as a colonial soldier says someday"
 tapedShape: "720 / 396"
+result: "L"
 order: 5
-result: "Rafe lost"
 ---
 
 I told my brother one sec at 9:26. At 9:45 I told him for sure, one sec. At 10:04 he said one sec is misleading.
@@ -23,6 +23,6 @@ Then he called a penalty on me for an unprotected double one sec. I said two Ls 
 
 He wanted to discuss it later. I said in a sec.
 
-I'm not challenging the call. I'll just say the fans are going to be hanging on to the replay for a while.
+So I'll take the L, but it's one where the fans get to hang on to some instant replays and conspiracies.
 
-**Ruling: Orly wins.** One sec does not mean a few hours. When Rafe means later, he has to say "later."
+One sec does not mean a few hours. From now on, if I mean later, I'm saying later.

@@ -7,8 +7,8 @@ image: delay-everything
 taped: gta.webp
 tapedAlt: "A phone photo of GTA 6 on a TV"
 tapedShape: "900 / 1002"
+result: "W"
 order: 1
-result: "Rafe won"
 ---
 
 If something isn't ready, delay it. If it is ready, honestly, maybe still delay it. GTA 6 was supposed to come out in fall 2025. Then it was May. Then it was November. Every time they moved it, people got mad, and then they got more excited, which is the whole play. You build seemingly insurmountable hype with delays, and you use those delays to surmount the hype.
@@ -22,5 +22,3 @@ There is one rule. You have to show up eventually. If you delay something foreve
 My brother says none of this helps if the game is bad. Fair. I'd still delay it. Worst case, nobody finds out for another six months.
 
 So if you're waiting on me right now, I'm not late. You're in the hype window.
-
-**Ruling: Rafe wins.** You can delay anything, as long as you eventually show up.
