@@ -13,7 +13,7 @@ There is a table of reading material (while you wait). Reading is what the site 
 - A stack of magazines on a table labeled "Reading material". Pointing at it opens the top magazine a little and a bubble says "While you wait." On phones it sits open. It is the only link on the homepage.
 - Articles written by Orly on behalf of Rafe. The voice of "Delay Everything" is approved.
 - The magazine opening on the table to a contents page.
-- The site is a surprise. It stays behind the password and out of search until Orly says otherwise.
+- The site is public. Rafe has not been told; he finds it by searching his own name.
 
 ## Rejected
 - Characters turning from ink to color on hover, and the room dimming.
@@ -39,13 +39,14 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Ending.** Every article ends on its W or L with one plain reason, in first person (`verdict` in the file). Nothing comes after it. A W says how he won, an L says what he learned. The site will not build if one is missing. The fiction line sits on the left page.
 
 ## Before launch
-`public/found/` holds other people's pictures. Fine behind the password. Clear or swap each before the site is public.
+`public/found/` holds other people's pictures. The site is public, so take one down the same day if anyone complains.
 - Orly decided to keep the Wiggles. The fish hammer is cropped in, with the seller credited at the foot of the page (`credit` in the file).
 - Most likely to be a problem: Wiggles still, GTA 6 shot, fish hammer photo.
 - Check who took it: gorilla, salt in hands, foul pole, white elephant, plane, plane window, pocket watch, goat farmer (a real person), coach portrait, Type Shit hat, candle, lamp, Ronaldo bust, pretzel stand, couch in plastic, soda machine, Drake CDs, baguettes.
 - Lowest risk: the Franz Ferdinand car (1914).
 
 ### The switch
+**Launched 2026-12-21. Step 1 is done.** The password page is in the git history if it is ever needed again.
 Orly has decided Rafe finds this himself, publicly. Do not suggest showing him first.
 1. Set `LIVE` to true in `src/launch.js` and delete `middleware.js`. That opens robots.txt and removes noindex.
 2. Add the site in Google Search Console and submit `/sitemap.xml`.

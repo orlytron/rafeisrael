@@ -1,3 +1,2 @@
-// The launch switch. While false, every page tells search engines to stay out.
-// To launch: set this to true and delete middleware.js (the password page).
-export const LIVE = false;
+// The launch switch. True since 2026-12-21: the site is public and search engines are welcome.
+export const LIVE = true;
