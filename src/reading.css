@@ -10,12 +10,14 @@
 .face { position: absolute; inset: 0; backface-visibility: hidden; overflow: hidden; background: #fdfdfb; } .face.back { transform: rotateY(180deg); }
 /* A poster: one photocopied picture on colored paper, his line pasted over it on strips. */
 .poster { position: relative; height: 100%; overflow: hidden; }
-.poster img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.poster q { quotes: none; position: absolute; left: 6%; right: 8%; bottom: 6%; font-weight: 600; font-size: calc(var(--p) * .088); line-height: 1.24; letter-spacing: -.03em; }
+/* Every poster reads the same way: his line on top, the picture under it. */
+.poster img { position: absolute; left: 0; top: 19%; width: 100%; height: 100%; object-fit: cover; }
+.poster.covered img { top: 0; }
+.poster q { quotes: none; position: absolute; z-index: 1; left: 6%; right: 8%; top: 5.5%; font-weight: 600; font-size: calc(var(--p) * .1); line-height: 1.24; letter-spacing: -.03em; }
+.poster.long q { font-size: calc(var(--p) * .074); }
 .poster q span { background: #fdfdfb; padding: .02em .22em .06em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .poster video.low { position: absolute; left: 0; bottom: 0; width: 100%; height: auto; aspect-ratio: 1; }
-.poster.bare q, .poster.top q { bottom: auto; top: 6%; font-size: calc(var(--p) * .115); }
-.poster.long q { font-size: calc(var(--p) * .07); } .poster.bare.long q { font-size: calc(var(--p) * .092); }
+.poster img.photo { top: auto; left: auto; right: 0; bottom: 0; width: 120%; max-width: none; height: auto; -webkit-mask-image: linear-gradient(transparent, #000 22%); mask-image: linear-gradient(transparent, #000 22%); }
 @media (max-aspect-ratio: 1/1) {
   .table-top { overflow: visible; padding-bottom: 28px; }
   .spread { --h: auto; width: 100%; height: auto; --p: calc(100vw - 40px); margin-top: 12px; place-self: start stretch; perspective: none; }

@@ -24,7 +24,8 @@ There is a table of reading material (while you wait). Reading is what the site 
 
 ## The magazine: style guide
 It is a punk zine. Writing first. The pictures change style from page to page; the type never does.
-- **Hover is the poster.** One picture and one line from Rafe. Never the article.
+- **Hover is the poster.** Rafe's line on top, one picture under it. Never the article.
+- **Orly approves every picture before it goes in.** Suggest first, with the reason. A subject that is a real thing gets a real picture of that thing.
 - **Click is the article.** The page turns, and something he texted gets taped over the poster.
 - **Length.** One page, about 200 words. If a screen is too short, a "More" arrow shows.
 - **Pictures are found, not generated.** First choice: things Rafe texted Orly. Then his own drawings. No image generation.

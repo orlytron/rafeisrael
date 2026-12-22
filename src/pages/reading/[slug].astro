@@ -4,13 +4,14 @@ import '../../reading.css';
 import { reading } from '../../data-reading.js';
 export const getStaticPaths = () => reading.map((a, i) => ({ params: { slug: a.slug }, props: { a, next: reading[(i + 1) % reading.length] } }));
 const { a, next } = Astro.props;
+const photo = (f) => f?.endsWith('.photo');
 const moving = (f) => f?.endsWith('.mp4');
 ---
 <Page title={`${a.title} | Rafe Israel`} description={`${a.title}, by Rafe Israel.`} bg="#8a5a34">
   <main class="table-top">
     <nav class="bar"><a href="/reading/">Contents</a><a href={`/reading/${next.slug}/`}>Next page</a></nav>
     <div class="spread">
-      <div class="page left"><div class:list={['poster', !a.image && 'bare', a.line.length > 44 && 'long', moving(a.image) && 'top', a.taped && 'covered']} style={`background:${a.color}`}>{a.image && (moving(a.image) ? <video class="low" src={`/found/${a.image}`} muted loop playsinline data-loop aria-hidden="true"></video> : <img src={`/zine/${a.image}.webp`} alt="" width="1080" height="1421" />)}<q><span>{a.line}</span></q></div>
+      <div class="page left"><div class:list={['poster', !a.image && 'bare', a.line.length > 44 && 'long', moving(a.image) && 'top', a.taped && 'covered']} style={`background:${a.color}`}>{a.image && (moving(a.image) ? <video class="low" src={`/found/${a.image}`} muted loop playsinline data-loop aria-hidden="true"></video> : <img class:list={[photo(a.image) && 'photo']} src={photo(a.image) ? `/found/${a.image.replace('.photo', '.webp')}` : `/zine/${a.image}.webp`} alt="" />)}<q><span>{a.line}</span></q></div>
         {a.taped && <figure class:list={['taped', moving(a.taped) && 'wide']} style={`aspect-ratio:${a.tapedShape}`}>
           {moving(a.taped) ? <video src={`/found/${a.taped}`} muted loop playsinline data-loop aria-label={a.tapedAlt}></video> : <img src={`/found/${a.taped}`} alt={a.tapedAlt} />}
         </figure>}</div>
