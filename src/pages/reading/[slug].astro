@@ -1,30 +1,26 @@
 ---
 import Page from '../../layouts/Page.astro';
-export const getStaticPaths = () =>
-  Object.entries(import.meta.glob('../../reading/*.md', { eager: true })).map(([p, m]) => ({
-    params: { slug: p.split('/').pop().replace('.md', '') }, props: { m, written: m.rawContent().trim().length > 0 },
-  }));
-const { m, written } = Astro.props;
-const { title, art, w, h, bg, picture } = m.frontmatter;
+import '../../reading.css';
+import { reading } from '../../data-reading.js';
+export const getStaticPaths = () => reading.map((a, i) => ({ params: { slug: a.slug }, props: { a, next: reading[(i + 1) % reading.length] } }));
+const { a, next } = Astro.props;
 ---
-<Page title={`${title} | Rafe Israel`} description={`${title}, by Rafe Israel.`} bg="#ffffff">
-  <main>
-    <div class:list={['cover', picture]} style={`background:${bg}`}><img src={`/art/read-${art}.webp`} alt="" width={w} height={h} /></div>
-    <div class="text">
-      <a href="/reading/">Reading material</a>
-      <article><h1>{title}</h1><p class="by">Rafe Israel</p>{written ? <m.Content /> : <p>Not written yet.</p>}</article>
-      <p class="note">This article is fiction.</p>
+<Page title={`${a.title} | Rafe Israel`} description={`${a.title}, by Rafe Israel.`} bg="#8a5a34">
+  <main class="table-top">
+    <nav class="bar"><a href="/reading/">Contents</a><a href={`/reading/${next.slug}/`}>Next page</a></nav>
+    <div class="spread">
+      <div class="page left"><div class:list={['quote', a.line.length > 44 && 'long']} style={`background:${a.color}`}><q>{a.line}</q><span>Rafe Israel</span></div></div>
+      <div class="page right"><article tabindex="0">
+        <h1>{a.title}</h1>
+        {a.written ? <a.Content /> : <p>Not written yet.</p>}
+        <p class="note">This article is fiction.</p>
+      </article></div>
     </div>
   </main>
 </Page>
 <style>
-  main { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); color: #0d0d0d; }
-  .cover { position: sticky; top: 0; height: 100svh; display: flex; } .cover img { width: 100%; height: auto; align-self: flex-start; } .cover.bottom img { align-self: flex-end; }
-  .text { display: flex; flex-direction: column; min-height: 100svh; padding: clamp(18px, 2.6vw, 40px) clamp(20px, 6vw, 96px); }
-  .text > a { align-self: flex-start; font-size: clamp(18px, 1.7vw, 24px); font-weight: 600; padding: 10px 0; text-underline-offset: .2em; }
-  article { flex: 1; max-width: 36em; padding: clamp(28px, 9svh, 96px) 0; font-size: clamp(18px, 1.45vw, 21px); line-height: 1.55; }
-  h1 { margin: 0; font-size: clamp(40px, 5.4vw, 84px); line-height: .98; letter-spacing: -.03em; font-weight: 600; text-wrap: balance; }
-  .by { margin: 14px 0 36px; font-weight: 600; }
-  .note { margin: 0; font-size: 15px; }
-  @media (max-width: 800px) { main { display: block; } .cover { position: static; height: 38svh; overflow: hidden; } .text { min-height: 62svh; } article { padding: 20px 0 36px; } }
+  article { height: 100%; overflow-y: auto; padding: calc(var(--p) * .08) calc(var(--p) * .085); display: flex; flex-direction: column; font-size: clamp(16px, calc(var(--p) * .034), 21px); line-height: 1.5; }
+  h1 { margin: 0 0 .5em; font-size: calc(var(--p) * .105); line-height: .98; letter-spacing: -.035em; font-weight: 600; text-wrap: balance; }
+  .note { margin: auto 0 0; padding-top: 24px; font-size: 14px; }
+  @media (max-aspect-ratio: 1/1) { .page.left { aspect-ratio: 4 / 3; } article { height: auto; overflow: visible; min-height: 44svh; padding: 24px 20px; font-size: 18px; } }
 </style>

@@ -1,0 +1,7 @@
+---
+title: "Just Use Salt"
+line: "why use other shit just use salt"
+source: "Rafe to Orly, 2026-09-09. Line is word for word."
+color: "#e6dfb0"
+order: 6
+---

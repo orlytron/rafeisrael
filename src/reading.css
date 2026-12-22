@@ -1,0 +1,20 @@
+/* The magazine: two pages lying open on the waiting room table. */
+.table-top { min-height: 100svh; display: grid; grid-template-rows: auto 1fr; padding: clamp(14px, 2vw, 28px) clamp(20px, 5vw, 72px) 0; color: #fff; overflow: hidden; }
+.bar { display: flex; justify-content: space-between; font-weight: 600; font-size: clamp(17px, 1.5vw, 21px); }
+.bar a { padding: 10px 0; text-underline-offset: .2em; }
+.spread { --h: min(80svh, 58vw); --p: calc(var(--h) * .76); place-self: center; position: relative; width: calc(var(--p) * 2); height: var(--h); perspective: calc(var(--h) * 3.2); color: #0d0d0d; }
+.page { position: absolute; top: 0; width: 50%; height: 100%; overflow: hidden; background: #fdfdfb;
+  box-shadow: 0 3px 0 #e8e4d8, 0 6px 0 #cfc8b8, 0 9px 0 #f7faf6, 0 12px 0 #cfc8b8, 0 18px 0 #67411f; }
+.page.left { left: 0; border-right: 1px solid rgb(0 0 0 / .18); } .page.right { right: 0; }
+.leaf { position: absolute; top: 0; left: 50%; width: 50%; height: 100%; transform-origin: 0 50%; transform-style: preserve-3d; z-index: 3; }
+.face { position: absolute; inset: 0; backface-visibility: hidden; overflow: hidden; background: #fdfdfb; } .face.back { transform: rotateY(180deg); }
+.quote { height: 100%; padding: 9%; display: flex; flex-direction: column; justify-content: space-between; }
+.quote q { quotes: none; font-weight: 600; font-size: calc(var(--p) * .118); line-height: 1.02; letter-spacing: -.03em; text-wrap: balance; }
+.quote.long q { font-size: calc(var(--p) * .094); }
+.quote span { font-weight: 600; font-size: calc(var(--p) * .034); }
+@media (max-aspect-ratio: 1/1) {
+  .table-top { overflow: visible; padding-bottom: 28px; }
+  .spread { width: 100%; height: auto; --p: calc(100vw - 40px); margin-top: 12px; place-self: start stretch; perspective: none; }
+  .page { position: static; width: 100%; height: auto; } .page.left { border: 0; border-bottom: 1px solid rgb(0 0 0 / .18); }
+  .leaf { display: none; }
+}

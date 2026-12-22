@@ -19,11 +19,20 @@ There is a table of reading material (while you wait). Reading is what the site 
 - A page for each character.
 
 ## Placeholder, not approved
-- The three cover headlines in `src/reading/`.
+- The 15 article ideas and headlines in `src/reading/`.
+- The "L" on One Sec. Rafe conceded that one in the thread. Idea: every article ends with a W or an L.
+
+## The magazine
+One magazine opens on the table to a contents page. Pointing at an article puts Rafe's own line on the facing page. Clicking turns the page to it.
+
+## Rafe's voice
+Taken from his texts with Orly. He argues like a sports commentator, not a professor: ranks things, borrows sports terms, makes a real case for something small, and takes the L when he loses. Short sentences. He is amused, never angry. That is the difference from Erick.
 
 ## Adding an article
-Each file in `src/reading/` is one magazine: a headline, a picture and a color at the top, the text below. With no text, the page says "Not written yet."
-Every article carries the line "This article is fiction."
+Each file in `src/reading/` is one article. `line` is word for word from his texts and `source` says when. The text goes below the second `---`. With no text, the page says "Not written yet."
+- Every opinion must trace to something he actually said. No line, no article.
+- Leave out family, friends by name, dating, work, health, money and anything a stranger could hold against him.
+- Every article carries the line "This article is fiction."
 
 ## Hover
 - At rest every character is drawn in one ink on white. The chairs are the color.
