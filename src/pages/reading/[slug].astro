@@ -10,7 +10,7 @@ const { a, next } = Astro.props;
   <main class="table-top">
     <nav class="bar"><a href={issueUrl(a.issue)}>Contents</a><a href={`/reading/${next.slug}/`}>Next page</a></nav>
     <div class="spread">
-      <div class="page left"><Poster a={a} /><p class="note">This article is fiction.</p></div>
+      <div class="page left"><Poster a={a} /><p class="note">This article is fiction.{a.credit && ` Photo: ${a.credit}`}</p></div>
       <div class="page right"><article tabindex="0">
         <h1 class:list={[a.title.length > 28 && 'longer']}>{a.title}</h1>
         {a.written ? <a.Content /> : <p>Not written yet.</p>}

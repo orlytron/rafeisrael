@@ -40,6 +40,7 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 
 ## Before launch
 `public/found/` holds other people's pictures. Fine behind the password. Clear or swap each before the site is public.
+- Orly decided to keep the Wiggles. The fish hammer is cropped in, with the seller credited at the foot of the page (`credit` in the file).
 - Most likely to be a problem: Wiggles still, GTA 6 shot, fish hammer photo.
 - Check who took it: gorilla, salt in hands, foul pole, white elephant, plane, plane window, pocket watch, goat farmer (a real person), coach portrait, Type Shit hat, candle, lamp, Ronaldo bust, pretzel stand, couch in plastic, soda machine, Drake CDs, baguettes.
 - Lowest risk: the Franz Ferdinand car (1914).

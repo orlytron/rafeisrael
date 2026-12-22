@@ -5,7 +5,8 @@ source: "Rafe to Orly, 2025-10-03. Line is word for word."
 color: "#6caae4"
 result: "W"
 photo: fish-hammer.webp
-ratio: 1.399
+ratio: 1.170
+credit: "jimbodetools.com"
 verdict: "I need a hammer to get the money to get the hammer. That’s the best reason to own one I’ve heard yet."
 order: 2
 ---
