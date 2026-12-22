@@ -33,13 +33,14 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 - **Type.** Hanken Grotesk only.
 - **W or L.** Every article gets one, small and light, in the margin of the contents. A W is a flex. An L is a lesson.
 - **The record.** Top right of the contents. Always the full record. It never changes as you point at articles.
-- **Past 15 articles,** the contents turns to a second page and the record carries over. It does not scroll.
+- **Issues.** Each magazine on the table is an issue with its own cover, contents and record. Fifteen articles fill one. The newest is on top, and the others are linked at the top right. Issue 1 is full. Covers use Rafe's own frames.
+- **Plane stories** stay far apart in the running order.
 - **Ending.** Every article ends on its W or L with one plain reason, in first person (`verdict` in the file). Nothing comes after it. A W says how he won, an L says what he learned. The site will not build if one is missing. The fiction line sits on the left page.
 
 ## Before launch
 `public/found/` holds other people's pictures. Fine behind the password. Clear or swap each before the site is public.
 - Most likely to be a problem: Wiggles still, GTA 6 shot, Someday GIF, fish hammer photo.
-- Check who took it: gorilla, salt in hands, foul pole, white elephant, soda machine, Drake CDs, baguettes.
+- Check who took it: gorilla, salt in hands, foul pole, white elephant, plane, kid on the plane (a stranger's child: license or reshoot), goat farmer (a real person), coach portrait, Type Shit hat, candle, soda machine, Drake CDs, baguettes.
 - Lowest risk: the Franz Ferdinand car (1914).
 
 ## Rafe's voice

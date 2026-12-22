@@ -4,7 +4,7 @@ const { a } = Astro.props;
 const moving = a.photo?.endsWith('.mp4');
 const tilt = [-2.6, 2.2, -1.6, 3, -3, 1.8][a.order % 6];
 ---
-<div class:list={['poster', a.line.length > 40 && 'long']} style={`background:${a.color}`}>
+<div class:list={['poster', a.line.length > 35 && 'long']} style={`background:${a.color}`}>
   <q><span>{a.line}</span></q>
   <div class="spot"><figure class="print" style={`--r:${a.ratio ?? 1.3};rotate:${tilt}deg`}>
     {moving ? <video src={`/found/${a.photo}`} muted loop playsinline data-loop aria-hidden="true"></video>

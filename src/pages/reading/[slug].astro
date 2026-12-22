@@ -2,13 +2,13 @@
 import Page from '../../layouts/Page.astro';
 import '../../reading.css';
 import Poster from '../../components/Poster.astro';
-import { reading } from '../../data-reading.js';
-export const getStaticPaths = () => reading.map((a, i) => ({ params: { slug: a.slug }, props: { a, next: reading[(i + 1) % reading.length] } }));
+import { issues, issueUrl } from '../../data-reading.js';
+export const getStaticPaths = () => issues.flatMap(({ articles }) => articles.map((a, i) => ({ params: { slug: a.slug }, props: { a, next: articles[(i + 1) % articles.length] } })));
 const { a, next } = Astro.props;
 ---
 <Page title={`${a.title} | Rafe Israel`} description={`${a.title}, by Rafe Israel.`} bg="#8a5a34">
   <main class="table-top">
-    <nav class="bar"><a href="/reading/">Contents</a><a href={`/reading/${next.slug}/`}>Next page</a></nav>
+    <nav class="bar"><a href={issueUrl(a.issue)}>Contents</a><a href={`/reading/${next.slug}/`}>Next page</a></nav>
     <div class="spread">
       <div class="page left"><Poster a={a} /><p class="note">This article is fiction.</p></div>
       <div class="page right"><article tabindex="0">
