@@ -6,6 +6,8 @@ color: "#b9fdcd"
 result: "L"
 verdict: "Denise got her fondue set back. I have to live with that, and so does Denise."
 order: 12
+photo: white-elephant.webp
+ratio: 1.800
 ---
 
 Regifting is a cardinal sin. I would never.
