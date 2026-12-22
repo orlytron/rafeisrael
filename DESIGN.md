@@ -41,7 +41,7 @@ It is a punk zine. Writing first. The pictures change style from page to page; t
 ## Before launch
 `public/found/` holds other people's pictures. Fine behind the password. Clear or swap each before the site is public.
 - Most likely to be a problem: Wiggles still, GTA 6 shot, Someday GIF, fish hammer photo.
-- Check who took it: gorilla, salt in hands, foul pole, white elephant, plane, kid on the plane (a stranger's child: license or reshoot), goat farmer (a real person), coach portrait, Type Shit hat, candle, Ronaldo bust, pretzel stand, couch in plastic, soda machine, Drake CDs, baguettes.
+- Check who took it: gorilla, salt in hands, foul pole, white elephant, plane, kid on the plane (a stranger's child: license or reshoot), goat farmer (a real person), coach portrait, Type Shit hat, candle, lamp, Ronaldo bust, pretzel stand, couch in plastic, soda machine, Drake CDs, baguettes.
 - Lowest risk: the Franz Ferdinand car (1914).
 
 ## Rafe's voice
